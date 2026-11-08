@@ -1,0 +1,70 @@
+{
+  "num_episodes": 400,
+  "successes": 280,
+  "total_executed_actions": 52873,
+  "failed_action_rate": 0.11376316834679326,
+  "S@30": 0.3725,
+  "successes_at_30": 149,
+  "PMean@30": 23.33,
+  "mean_discovery_step_success_only_at_30": 10.409395973154362,
+  "S@50": 0.46,
+  "successes_at_50": 184,
+  "PMean@50": 34.8525,
+  "mean_discovery_step_success_only_at_50": 15.896739130434783,
+  "S@100": 0.5425,
+  "successes_at_100": 217,
+  "PMean@100": 59.8525,
+  "mean_discovery_step_success_only_at_100": 25.152073732718893,
+  "S@200": 0.645,
+  "successes_at_200": 258,
+  "PMean@200": 99.9575,
+  "mean_discovery_step_success_only_at_200": 44.34496124031008,
+  "S@300": 0.7,
+  "successes_at_300": 280,
+  "PMean@300": 132.4825,
+  "mean_discovery_step_success_only_at_300": 60.260714285714286,
+  "per_room": {
+    "Bathroom": {
+      "num_episodes": 90,
+      "S@30": 0.25555555555555554,
+      "S@50": 0.3,
+      "S@100": 0.3333333333333333,
+      "S@200": 0.5222222222222223,
+      "S@300": 0.6333333333333333
+    },
+    "Bedroom": {
+      "num_episodes": 100,
+      "S@30": 0.39,
+      "S@50": 0.59,
+      "S@100": 0.73,
+      "S@200": 0.82,
+      "S@300": 0.82
+    },
+    "Kitchen": {
+      "num_episodes": 110,
+      "S@30": 0.37272727272727274,
+      "S@50": 0.41818181818181815,
+      "S@100": 0.4636363636363636,
+      "S@200": 0.5181818181818182,
+      "S@300": 0.6090909090909091
+    },
+    "LivingRoom": {
+      "num_episodes": 100,
+      "S@30": 0.46,
+      "S@50": 0.52,
+      "S@100": 0.63,
+      "S@200": 0.72,
+      "S@300": 0.74
+    }
+  },
+  "status": "COMPLETE",
+  "method": "full",
+  "split": "procthor_single_room_ood_test",
+  "num_houses": 40,
+  "workers": 2,
+  "episode_sha256": "aba0627759611e4d260883beecc458af5e1a3eb773a6827babd46a338faaa2ec",
+  "master_task_sha256": "aba0627759611e4d260883beecc458af5e1a3eb773a6827babd46a338faaa2ec",
+  "author_note": "Frozen iTHOR trained policy on held-out 40 single-room ProcTHOR test houses; zero OOD retraining",
+  "privileged_simulator_metadata_to_policy": false,
+  "type": "FROZEN_FINAL_POLICY"
+}

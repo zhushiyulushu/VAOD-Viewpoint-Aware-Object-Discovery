@@ -1,0 +1,45 @@
+# Temporary data, logs, and local environments
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+envs/
+.cache/
+*.log
+*.tmp
+*.part
+*.pid
+.DS_Store
+
+# Credentials / local configuration
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*credentials*
+*access_token*
+
+# Experiment bulk, external checkouts and model cache
+**/external_baselines/cow/
+**/external_baselines/embclip_author/
+**/external_baselines/embclip_openai_clip/
+**/external_baselines/embclip_rn50_cache/
+**/torch_cache/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+*.parquet
+*.tar
+*.tar.gz
+*.zip
+*.rar
+*.unity
+
+# Explicitly curated small result summaries are staged separately.
+# Never force-add binary artifacts without rights/size/provenance review.

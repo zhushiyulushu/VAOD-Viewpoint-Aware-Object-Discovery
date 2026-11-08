@@ -1,0 +1,17 @@
+{
+  "seed": 7,
+  "checkpoint_evidence": {
+    "seed": 7,
+    "preference": "sensors_revision/outputs/models/train80_pref_only_s7_stability_v1/checkpoint.pt",
+    "feasibility": "sensors_revision/outputs/models/train80_feasibility_s7_stability_v1/checkpoint.pt",
+    "preference_sha256": "53131b4af81d1332076b60672482b7ddedd6fe5e24de02e09b0f5ffe9ac2c8b6",
+    "feasibility_sha256": "9c4fb438bb9315021a568b0f0403aa47c1f0efdf995d3066187cc1e1e1a1bdba",
+    "preference_baseline_sha256": "3dc38aefd93fda709a45750f8952efc9a8e69a0302d2c4e70aaf882c1a1ed7ab",
+    "feasibility_baseline_sha256": "806334d55eaeaca4a81693ce8879c9fe2fbaaab55b3a7f5c73c6845af3df2033",
+    "loaded_models_and_vocabulary_match_seed42": true,
+    "training_provenance": "Requires independent Train80 training log/metadata audit. File name is not proof of independence."
+  },
+  "source_test_sha256": "e1b29d29d2bd67c68168693c19f8475980e6b9af47b6f237bc0e37dced1ee45a",
+  "freeze_sha256": "f799bf0c49cece2e85e0771d05b5355949e29dc6e9cd6be445320242c4cfade2",
+  "created_utc": "2026-10-18T13:13:50.579347+00:00"
+}

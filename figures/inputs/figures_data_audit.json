@@ -1,0 +1,7 @@
+{
+  "generated_figures": [
+    "fig3_training_loss_and_test_success.pdf/png",
+    "fig4_room_success_s100_s200_s300.pdf/png"
+  ],
+  "output_dir": "/root/autodl-tmp/VAOD1/work/sensors_revision/outputs/paper_figures_20261020/figures"
+}

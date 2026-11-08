@@ -1,0 +1,72 @@
+{
+  "status": "COMPLETE",
+  "ablation_variant": "A4_no_action_feedback",
+  "method": "VAOD_FINAL_ABLATION",
+  "evaluation_split": "val",
+  "mode": "full",
+  "num_episodes": 760,
+  "workers": 2,
+  "shard_sizes": [
+    400,
+    360
+  ],
+  "master_tasks_sha256": "e91eadc764f5f5055d91e8ff13c647cc1f48cc14891866c668a06640bc3fdad2",
+  "failed_action_rate": 0.22148819694611627,
+  "total_executed_actions": 91883,
+  "coverage_active_actions": 16564,
+  "coverage_overridden_actions": 4206,
+  "S@30": 0.35789473684210527,
+  "PMean@30": 23.628947368421052,
+  "successes_at_30": 272,
+  "mean_discovery_step_success_only_at_30": 10.404411764705882,
+  "S@50": 0.4842105263157895,
+  "PMean@50": 35.060526315789474,
+  "successes_at_50": 368,
+  "mean_discovery_step_success_only_at_50": 18.081521739130434,
+  "S@100": 0.5907894736842105,
+  "PMean@100": 57.36842105263158,
+  "successes_at_100": 449,
+  "mean_discovery_step_success_only_at_100": 27.146993318485524,
+  "S@200": 0.6842105263157895,
+  "PMean@200": 92.83815789473684,
+  "successes_at_200": 520,
+  "mean_discovery_step_success_only_at_200": 42.917307692307695,
+  "S@300": 0.7473684210526316,
+  "PMean@300": 121.15131578947368,
+  "successes_at_300": 568,
+  "mean_discovery_step_success_only_at_300": 60.357394366197184,
+  "per_room": {
+    "bathroom": {
+      "num_episodes": 200,
+      "S@30": 0.5,
+      "S@50": 0.735,
+      "S@100": 0.88,
+      "S@200": 0.92,
+      "S@300": 0.935
+    },
+    "bedroom": {
+      "num_episodes": 200,
+      "S@30": 0.255,
+      "S@50": 0.335,
+      "S@100": 0.475,
+      "S@200": 0.595,
+      "S@300": 0.665
+    },
+    "kitchen": {
+      "num_episodes": 160,
+      "S@30": 0.3875,
+      "S@50": 0.50625,
+      "S@100": 0.60625,
+      "S@200": 0.6875,
+      "S@300": 0.73125
+    },
+    "living_room": {
+      "num_episodes": 200,
+      "S@30": 0.295,
+      "S@50": 0.365,
+      "S@100": 0.405,
+      "S@200": 0.535,
+      "S@300": 0.655
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "status": "COMPLETE",
+  "method": "random_feedback",
+  "type": "AUTHOR_IMPLEMENTED_CLASSICAL_CONTROL_NOT_LITERATURE",
+  "split": "test",
+  "mode": "full",
+  "num_episodes": 800,
+  "workers": 2,
+  "failed_action_rate": 0.14153894509968268,
+  "total_executed_actions": 133624,
+  "privileged_simulator_metadata_to_policy": false,
+  "S@30": 0.24625,
+  "PMean@30": 26.0125,
+  "successes_at_30": 197,
+  "mean_discovery_step_success_only_at_30": 10.746192893401016,
+  "S@50": 0.3075,
+  "PMean@50": 40.36625,
+  "successes_at_50": 246,
+  "mean_discovery_step_success_only_at_50": 16.41869918699187,
+  "S@100": 0.4025,
+  "PMean@100": 72.31375,
+  "successes_at_100": 322,
+  "mean_discovery_step_success_only_at_100": 29.729813664596275,
+  "S@200": 0.53625,
+  "PMean@200": 124.695,
+  "successes_at_200": 429,
+  "mean_discovery_step_success_only_at_200": 58.70629370629371,
+  "S@300": 0.615,
+  "PMean@300": 167.415,
+  "successes_at_300": 492,
+  "mean_discovery_step_success_only_at_300": 83.78861788617886,
+  "per_room": {
+    "bathroom": {
+      "num_episodes": 200,
+      "S@30": 0.28,
+      "S@50": 0.35,
+      "S@100": 0.49,
+      "S@200": 0.645,
+      "S@300": 0.735
+    },
+    "bedroom": {
+      "num_episodes": 200,
+      "S@30": 0.215,
+      "S@50": 0.245,
+      "S@100": 0.285,
+      "S@200": 0.43,
+      "S@300": 0.525
+    },
+    "kitchen": {
+      "num_episodes": 200,
+      "S@30": 0.28,
+      "S@50": 0.325,
+      "S@100": 0.43,
+      "S@200": 0.58,
+      "S@300": 0.655
+    },
+    "living_room": {
+      "num_episodes": 200,
+      "S@30": 0.21,
+      "S@50": 0.31,
+      "S@100": 0.405,
+      "S@200": 0.49,
+      "S@300": 0.545
+    }
+  }
+}

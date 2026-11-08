@@ -1,0 +1,92 @@
+{
+  "num_episodes": 400,
+  "successes": 129,
+  "total_executed_actions": 84165,
+  "failed_action_rate": 0.056282302619853855,
+  "S@30": 0.25,
+  "successes_at_30": 100,
+  "PMean@30": 25.6025,
+  "mean_discovery_step_success_only_at_30": 9.41,
+  "S@50": 0.2725,
+  "successes_at_50": 109,
+  "PMean@50": 40.3225,
+  "mean_discovery_step_success_only_at_50": 11.81651376146789,
+  "S@100": 0.3125,
+  "successes_at_100": 125,
+  "PMean@100": 75.4625,
+  "mean_discovery_step_success_only_at_100": 19.28,
+  "S@200": 0.3225,
+  "successes_at_200": 129,
+  "PMean@200": 143.34,
+  "mean_discovery_step_success_only_at_200": 22.209302325581394,
+  "S@300": 0.3225,
+  "successes_at_300": 129,
+  "PMean@300": 211.09,
+  "mean_discovery_step_success_only_at_300": 22.209302325581394,
+  "per_room": {
+    "Bathroom": {
+      "num_episodes": 90,
+      "S@30": 0.16666666666666666,
+      "S@50": 0.23333333333333334,
+      "S@100": 0.34444444444444444,
+      "S@200": 0.37777777777777777,
+      "S@300": 0.37777777777777777
+    },
+    "Bedroom": {
+      "num_episodes": 100,
+      "S@30": 0.3,
+      "S@50": 0.3,
+      "S@100": 0.31,
+      "S@200": 0.31,
+      "S@300": 0.31
+    },
+    "Kitchen": {
+      "num_episodes": 110,
+      "S@30": 0.2636363636363636,
+      "S@50": 0.2818181818181818,
+      "S@100": 0.3,
+      "S@200": 0.3,
+      "S@300": 0.3
+    },
+    "LivingRoom": {
+      "num_episodes": 100,
+      "S@30": 0.26,
+      "S@50": 0.27,
+      "S@100": 0.3,
+      "S@200": 0.31,
+      "S@300": 0.31
+    }
+  },
+  "status": "COMPLETE",
+  "method": "clipnav_ported",
+  "num_houses": 40,
+  "workers": 2,
+  "split": "procthor_single_room_ood_test",
+  "master_task_sha256": "aba0627759611e4d260883beecc458af5e1a3eb773a6827babd46a338faaa2ec",
+  "source_dataset_sha256": "9a9fa6f134e76fe87f3fd92c00883651cf9fadf4e9ad4072d6d73be229f001dc",
+  "type": "EXTERNAL_POLICY_ADAPTER_NOT_AUTOMATICALLY_OFFICIAL",
+  "adapter_fingerprint": {
+    "method": "clipnav_ported",
+    "adapter_py": "/root/autodl-tmp/VAOD1/work/VAOD_OOD400_CorePort_20261026/clipnav_ood_bridge.py",
+    "adapter_sha256": "00f3c7a0f010939fa864bf4304b6ad6e71bf1051a173cc8826cc0bdbc51bb40d",
+    "model_files": {
+      "/root/autodl-tmp/VAOD1/work/VAOD_SeqCLIPNav_Core_Parallel4_20261026/PAPER_METHOD_AND_DEVIATIONS.md": "6aee432c5233496812473cbbb543734f0e4e2d092956604936e7c80acc2c906e",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_baselines/embclip_openai_clip/clip/clip.py": "9540f200fbf8145479fa655382a56dab048d238cc698b9cbd8df3b6d86d3f1b6",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_baselines/embclip_openai_clip/clip/model.py": "9902cbe5ee90a1da2aa3e6f043e8a23dc1f8831193b963785c9af03d5c7bef2c",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_baselines/embclip_openai_clip/clip/simple_tokenizer.py": "d1b09f10ed3d1e2c343619cb98cbfacb92363dd8607526a43aa7fe2d60d15bad",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_baselines/embclip_rn50_cache/RN50.pt": "afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_baselines/official_core_adapters/clipnav_core.py": "e16acf4d07f444ab82f6b1e366f0e6b673d1beb65e80fdc5a94622e86ef8c679",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/outputs/runs_baselines/core_stage_20261026/clipnav_core/audit_800.json": "e36a0a4771785fbbaafe3ea57ffe0a9a6bee5730e56c3357640254fae329d737"
+    },
+    "origin_test800_run": "/root/autodl-tmp/VAOD1/work/sensors_revision/outputs/runs_baselines/core_stage_20261026/clipnav_core/audit_800.json",
+    "allowed_policy_inputs": [
+      "rgb",
+      "goal",
+      "action_feedback"
+    ],
+    "experiment_protocol": "OOD400_20261026_LAST_VALID_RGB_HOLD",
+    "spec_sha256": "9da1401c32561b2ef7140b8f27931e7d0dea0703c14e3ca698b8018d3714370a"
+  },
+  "technical_rgb_policy": "SAME_ALL_METHODS_2_NONPOLICY_PASS_THEN_LAST_VALID_RGB_HOLD_NO_CLEAR_CREDIT",
+  "privileged_simulator_metadata_to_policy": false
+}

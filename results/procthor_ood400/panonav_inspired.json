@@ -1,0 +1,70 @@
+{
+  "num_episodes": 400,
+  "successes": 161,
+  "total_executed_actions": 76301,
+  "failed_action_rate": 0.09801968519416522,
+  "S@30": 0.2775,
+  "successes_at_30": 111,
+  "PMean@30": 25.17,
+  "mean_discovery_step_success_only_at_30": 9.99099099099099,
+  "S@50": 0.3375,
+  "successes_at_50": 135,
+  "PMean@50": 39.015,
+  "mean_discovery_step_success_only_at_50": 15.488888888888889,
+  "S@100": 0.3725,
+  "successes_at_100": 149,
+  "PMean@100": 71.01,
+  "mean_discovery_step_success_only_at_100": 20.48993288590604,
+  "S@200": 0.4025,
+  "successes_at_200": 161,
+  "PMean@200": 131.6,
+  "mean_discovery_step_success_only_at_200": 28.577639751552795,
+  "S@300": 0.4025,
+  "successes_at_300": 161,
+  "PMean@300": 191.35,
+  "mean_discovery_step_success_only_at_300": 28.577639751552795,
+  "per_room": {
+    "Bathroom": {
+      "num_episodes": 90,
+      "S@30": 0.2222222222222222,
+      "S@50": 0.4,
+      "S@100": 0.4777777777777778,
+      "S@200": 0.5888888888888889,
+      "S@300": 0.5888888888888889
+    },
+    "Bedroom": {
+      "num_episodes": 100,
+      "S@30": 0.28,
+      "S@50": 0.32,
+      "S@100": 0.37,
+      "S@200": 0.38,
+      "S@300": 0.38
+    },
+    "Kitchen": {
+      "num_episodes": 110,
+      "S@30": 0.24545454545454545,
+      "S@50": 0.2545454545454545,
+      "S@100": 0.2636363636363636,
+      "S@200": 0.2636363636363636,
+      "S@300": 0.2636363636363636
+    },
+    "LivingRoom": {
+      "num_episodes": 100,
+      "S@30": 0.36,
+      "S@50": 0.39,
+      "S@100": 0.4,
+      "S@200": 0.41,
+      "S@300": 0.41
+    }
+  },
+  "status": "COMPLETE",
+  "method": "panonav_inspired",
+  "split": "procthor_single_room_ood_test",
+  "num_houses": 40,
+  "workers": 2,
+  "episode_sha256": "aba0627759611e4d260883beecc458af5e1a3eb773a6827babd46a338faaa2ec",
+  "master_task_sha256": "aba0627759611e4d260883beecc458af5e1a3eb773a6827babd46a338faaa2ec",
+  "author_note": "Frozen iTHOR trained policy on held-out 40 single-room ProcTHOR test houses; zero OOD retraining",
+  "privileged_simulator_metadata_to_policy": false,
+  "type": "PANO_NONOFFICIAL"
+}

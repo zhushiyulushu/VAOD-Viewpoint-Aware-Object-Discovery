@@ -1,0 +1,9 @@
+CURVE loss_curve.csv column loss epochs 30 first 1.53258 last 1.49147
+CURVE loss_curve.csv column loss epochs 30 first 1.52967 last 1.49142
+CURVE loss_curve.csv column loss epochs 30 first 1.53379 last 1.49287
+CHECK S@30 41.7917% +/- 1.3712 pp
+CHECK S@50 52.2083% +/- 3.1458 pp
+CHECK S@100 64.5833% +/- 3.5052 pp
+CHECK S@200 74.4167% +/- 2.0628 pp
+CHECK S@300 79.1667% +/- 2.0704 pp
+FINAL_REAL_DATA_FIG3_WRITTEN /root/autodl-tmp/VAOD1/VAOD-GitHub-public-review-20261108/figures/outputs/fig3_final_loss_lines_success_bars_28pt

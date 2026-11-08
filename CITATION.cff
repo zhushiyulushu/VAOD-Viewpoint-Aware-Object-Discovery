@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying VAOD manuscript."
+type: software
+title: "VAOD: Viewpoint-Aware Object Discovery for Mapless Indoor Navigation"
+authors:
+  - given-names: Miao
+    family-names: Fan
+  - given-names: Shiyu
+    family-names: Zhu
+  - given-names: Chen
+    family-names: Ma
+  - given-names: Xiaoyu
+    family-names: Ma
+  - given-names: Haoyi
+    family-names: Xiong
+repository-code: "https://github.com/zhushiyulushu/VAOD-Viewpoint-Aware-Object-Discovery"

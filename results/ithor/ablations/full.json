@@ -1,0 +1,71 @@
+{
+  "status": "COMPLETE",
+  "evaluation_split": "val",
+  "policy_mode": "risk_loop_longmem_v4_relative_coverage",
+  "num_episodes": 760,
+  "successes": 615,
+  "failed_action_rate": 0.12227863848746547,
+  "total_executed_actions": 69129,
+  "v4_active_actions": 14912,
+  "v4_overridden_actions": 3727,
+  "workers": 2,
+  "mode": "full",
+  "shard_sizes": [
+    400,
+    360
+  ],
+  "S@30": 0.4842105263157895,
+  "PMean@30": 20.998684210526317,
+  "successes_at_30": 368,
+  "mean_discovery_step_success_only_at_30": 10.345108695652174,
+  "S@50": 0.6,
+  "PMean@50": 30.08421052631579,
+  "successes_at_50": 456,
+  "mean_discovery_step_success_only_at_50": 16.140350877192983,
+  "S@100": 0.7157894736842105,
+  "PMean@100": 46.757894736842104,
+  "successes_at_100": 544,
+  "mean_discovery_step_success_only_at_100": 25.220588235294116,
+  "S@200": 0.7894736842105263,
+  "PMean@200": 70.97236842105264,
+  "successes_at_200": 600,
+  "mean_discovery_step_success_only_at_200": 36.29833333333333,
+  "S@300": 0.8092105263157895,
+  "PMean@300": 91.15,
+  "successes_at_300": 615,
+  "mean_discovery_step_success_only_at_300": 41.673170731707316,
+  "per_room": {
+    "bathroom": {
+      "num_episodes": 200,
+      "S@30": 0.77,
+      "S@50": 0.88,
+      "S@100": 0.92,
+      "S@200": 0.935,
+      "S@300": 0.935
+    },
+    "bedroom": {
+      "num_episodes": 200,
+      "S@30": 0.3,
+      "S@50": 0.42,
+      "S@100": 0.53,
+      "S@200": 0.68,
+      "S@300": 0.7
+    },
+    "kitchen": {
+      "num_episodes": 160,
+      "S@30": 0.48125,
+      "S@50": 0.60625,
+      "S@100": 0.7375,
+      "S@200": 0.775,
+      "S@300": 0.7875
+    },
+    "living_room": {
+      "num_episodes": 200,
+      "S@30": 0.385,
+      "S@50": 0.495,
+      "S@100": 0.68,
+      "S@200": 0.765,
+      "S@300": 0.81
+    }
+  }
+}

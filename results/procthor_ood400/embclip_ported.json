@@ -1,0 +1,95 @@
+{
+  "num_episodes": 400,
+  "successes": 64,
+  "total_executed_actions": 56130,
+  "failed_action_rate": 0.025244967040798146,
+  "S@30": 0.16,
+  "successes_at_30": 64,
+  "PMean@30": 26.8575,
+  "mean_discovery_step_success_only_at_30": 5.109375,
+  "S@50": 0.16,
+  "successes_at_50": 64,
+  "PMean@50": 43.6575,
+  "mean_discovery_step_success_only_at_50": 5.109375,
+  "S@100": 0.16,
+  "successes_at_100": 64,
+  "PMean@100": 85.6575,
+  "mean_discovery_step_success_only_at_100": 5.109375,
+  "S@200": 0.16,
+  "successes_at_200": 64,
+  "PMean@200": 169.6575,
+  "mean_discovery_step_success_only_at_200": 5.109375,
+  "S@300": 0.16,
+  "successes_at_300": 64,
+  "PMean@300": 253.6575,
+  "mean_discovery_step_success_only_at_300": 5.109375,
+  "per_room": {
+    "Bathroom": {
+      "num_episodes": 90,
+      "S@30": 0.022222222222222223,
+      "S@50": 0.022222222222222223,
+      "S@100": 0.022222222222222223,
+      "S@200": 0.022222222222222223,
+      "S@300": 0.022222222222222223
+    },
+    "Bedroom": {
+      "num_episodes": 100,
+      "S@30": 0.26,
+      "S@50": 0.26,
+      "S@100": 0.26,
+      "S@200": 0.26,
+      "S@300": 0.26
+    },
+    "Kitchen": {
+      "num_episodes": 110,
+      "S@30": 0.12727272727272726,
+      "S@50": 0.12727272727272726,
+      "S@100": 0.12727272727272726,
+      "S@200": 0.12727272727272726,
+      "S@300": 0.12727272727272726
+    },
+    "LivingRoom": {
+      "num_episodes": 100,
+      "S@30": 0.22,
+      "S@50": 0.22,
+      "S@100": 0.22,
+      "S@200": 0.22,
+      "S@300": 0.22
+    }
+  },
+  "status": "COMPLETE",
+  "method": "embclip_ported",
+  "num_houses": 40,
+  "workers": 2,
+  "split": "procthor_single_room_ood_test",
+  "master_task_sha256": "aba0627759611e4d260883beecc458af5e1a3eb773a6827babd46a338faaa2ec",
+  "source_dataset_sha256": "9a9fa6f134e76fe87f3fd92c00883651cf9fadf4e9ad4072d6d73be229f001dc",
+  "type": "EXTERNAL_POLICY_ADAPTER_NOT_AUTOMATICALLY_OFFICIAL",
+  "adapter_fingerprint": {
+    "method": "embclip_ported",
+    "adapter_py": "/root/autodl-tmp/VAOD1/work/VAOD_OOD400_CorePort_20261026/embclip_ood_bridge.py",
+    "adapter_sha256": "7b5ae23788a1412f9fdb178d2a5e8d17431941ff7f364ee5b3d848724925589e",
+    "model_files": {
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_baselines/embclip_author/allenact_plugins/clip_plugin/clip_preprocessors.py": "2046684fe293183179c06527cd3ee74d1d8284a904d08e395b05df4185081072",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_baselines/embclip_author/allenact_plugins/clip_plugin/clip_zeroshot_objectnav_models.py": "15ee285d0b59c86402e8934db98391bff96bde3dec4162201f38aa98bf87cc59",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_baselines/embclip_author/allenact_plugins/robothor_plugin/robothor_tasks.py": "ce7d8c951102ba5cae5a53c34a7cfbfdc58becabb9b577a1bdac21aa49ce9f8f",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_baselines/embclip_author/projects/objectnav_baselines/experiments/clip/zeroshot_mixins.py": "3b4d2e7ca160a3cc8add09c73ad34f17d7bba65df762b116bf624d42f72abe19",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_baselines/embclip_author_checkpoint/embclip_robothor_zeroshot_author.pt": "ea961e46ac02d4004f11020927d57763e72f9565f6fa4d74ff5fb024ebb744db",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_baselines/embclip_openai_clip/clip/clip.py": "9540f200fbf8145479fa655382a56dab048d238cc698b9cbd8df3b6d86d3f1b6",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_baselines/embclip_openai_clip/clip/model.py": "9902cbe5ee90a1da2aa3e6f043e8a23dc1f8831193b963785c9af03d5c7bef2c",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_baselines/embclip_rn50_cache/RN50.pt": "afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_baselines/official_core_adapters/embclip_core.py": "8f55d183d0efb1e16d07234ae04455daaf97269aa064dd12c3ab30fdab9afce6",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/outputs/runs_baselines/core_stage_20261026/embclip_core/audit_800.json": "8d8b83c00ff25b355d50cb6a0b4740eefa3c603e474e465e85ffc9c4f8d976d3"
+    },
+    "origin_test800_run": "/root/autodl-tmp/VAOD1/work/sensors_revision/outputs/runs_baselines/core_stage_20261026/embclip_core/audit_800.json",
+    "allowed_policy_inputs": [
+      "rgb",
+      "goal",
+      "action_feedback"
+    ],
+    "experiment_protocol": "OOD400_20261026_LAST_VALID_RGB_HOLD",
+    "spec_sha256": "b503c567107f0efce30932be20a635dcec625e6b0dea12375e5f9aeb8de0acf3"
+  },
+  "technical_rgb_policy": "SAME_ALL_METHODS_2_NONPOLICY_PASS_THEN_LAST_VALID_RGB_HOLD_NO_CLEAR_CREDIT",
+  "privileged_simulator_metadata_to_policy": false
+}

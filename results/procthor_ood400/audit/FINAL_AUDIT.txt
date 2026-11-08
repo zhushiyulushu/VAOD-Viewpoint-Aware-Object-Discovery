@@ -1,0 +1,3 @@
+OOD3_COMPLETE_AUDIT_PASS embclip_ported S@100 0.16 S@200 0.16 S@300 0.16 persistent_bad_RGB 0 / 56130 affected_episodes 0
+OOD3_COMPLETE_AUDIT_PASS clipnav_ported S@100 0.3125 S@200 0.3225 S@300 0.3225 persistent_bad_RGB 57 / 84165 affected_episodes 1
+OOD3_COMPLETE_AUDIT_PASS cow_fbe_ported S@100 0.2525 S@200 0.2575 S@300 0.2575 persistent_bad_RGB 9 / 77664 affected_episodes 1

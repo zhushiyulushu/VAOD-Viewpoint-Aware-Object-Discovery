@@ -1,0 +1,615 @@
+{
+  "meta": {
+    "name": "standard_ithor_scene_split",
+    "num_scenes": 120,
+    "rule": "per room type: first 20 train, next 5 val, last 5 test"
+  },
+  "splits": {
+    "train": [
+      {
+        "scene": "FloorPlan1",
+        "room_type": "kitchen",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan2",
+        "room_type": "kitchen",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan3",
+        "room_type": "kitchen",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan4",
+        "room_type": "kitchen",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan5",
+        "room_type": "kitchen",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan6",
+        "room_type": "kitchen",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan7",
+        "room_type": "kitchen",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan8",
+        "room_type": "kitchen",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan9",
+        "room_type": "kitchen",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan10",
+        "room_type": "kitchen",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan11",
+        "room_type": "kitchen",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan12",
+        "room_type": "kitchen",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan13",
+        "room_type": "kitchen",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan14",
+        "room_type": "kitchen",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan15",
+        "room_type": "kitchen",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan16",
+        "room_type": "kitchen",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan17",
+        "room_type": "kitchen",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan18",
+        "room_type": "kitchen",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan19",
+        "room_type": "kitchen",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan20",
+        "room_type": "kitchen",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan201",
+        "room_type": "living_room",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan202",
+        "room_type": "living_room",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan203",
+        "room_type": "living_room",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan204",
+        "room_type": "living_room",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan205",
+        "room_type": "living_room",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan206",
+        "room_type": "living_room",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan207",
+        "room_type": "living_room",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan208",
+        "room_type": "living_room",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan209",
+        "room_type": "living_room",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan210",
+        "room_type": "living_room",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan211",
+        "room_type": "living_room",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan212",
+        "room_type": "living_room",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan213",
+        "room_type": "living_room",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan214",
+        "room_type": "living_room",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan215",
+        "room_type": "living_room",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan216",
+        "room_type": "living_room",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan217",
+        "room_type": "living_room",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan218",
+        "room_type": "living_room",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan219",
+        "room_type": "living_room",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan220",
+        "room_type": "living_room",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan301",
+        "room_type": "bedroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan302",
+        "room_type": "bedroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan303",
+        "room_type": "bedroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan304",
+        "room_type": "bedroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan305",
+        "room_type": "bedroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan306",
+        "room_type": "bedroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan307",
+        "room_type": "bedroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan308",
+        "room_type": "bedroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan309",
+        "room_type": "bedroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan310",
+        "room_type": "bedroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan311",
+        "room_type": "bedroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan312",
+        "room_type": "bedroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan313",
+        "room_type": "bedroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan314",
+        "room_type": "bedroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan315",
+        "room_type": "bedroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan316",
+        "room_type": "bedroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan317",
+        "room_type": "bedroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan318",
+        "room_type": "bedroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan319",
+        "room_type": "bedroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan320",
+        "room_type": "bedroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan401",
+        "room_type": "bathroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan402",
+        "room_type": "bathroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan403",
+        "room_type": "bathroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan404",
+        "room_type": "bathroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan405",
+        "room_type": "bathroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan406",
+        "room_type": "bathroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan407",
+        "room_type": "bathroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan408",
+        "room_type": "bathroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan409",
+        "room_type": "bathroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan410",
+        "room_type": "bathroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan411",
+        "room_type": "bathroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan412",
+        "room_type": "bathroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan413",
+        "room_type": "bathroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan414",
+        "room_type": "bathroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan415",
+        "room_type": "bathroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan416",
+        "room_type": "bathroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan417",
+        "room_type": "bathroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan418",
+        "room_type": "bathroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan419",
+        "room_type": "bathroom",
+        "split": "train"
+      },
+      {
+        "scene": "FloorPlan420",
+        "room_type": "bathroom",
+        "split": "train"
+      }
+    ],
+    "val": [
+      {
+        "scene": "FloorPlan21",
+        "room_type": "kitchen",
+        "split": "val"
+      },
+      {
+        "scene": "FloorPlan22",
+        "room_type": "kitchen",
+        "split": "val"
+      },
+      {
+        "scene": "FloorPlan23",
+        "room_type": "kitchen",
+        "split": "val"
+      },
+      {
+        "scene": "FloorPlan24",
+        "room_type": "kitchen",
+        "split": "val"
+      },
+      {
+        "scene": "FloorPlan25",
+        "room_type": "kitchen",
+        "split": "val"
+      },
+      {
+        "scene": "FloorPlan221",
+        "room_type": "living_room",
+        "split": "val"
+      },
+      {
+        "scene": "FloorPlan222",
+        "room_type": "living_room",
+        "split": "val"
+      },
+      {
+        "scene": "FloorPlan223",
+        "room_type": "living_room",
+        "split": "val"
+      },
+      {
+        "scene": "FloorPlan224",
+        "room_type": "living_room",
+        "split": "val"
+      },
+      {
+        "scene": "FloorPlan225",
+        "room_type": "living_room",
+        "split": "val"
+      },
+      {
+        "scene": "FloorPlan321",
+        "room_type": "bedroom",
+        "split": "val"
+      },
+      {
+        "scene": "FloorPlan322",
+        "room_type": "bedroom",
+        "split": "val"
+      },
+      {
+        "scene": "FloorPlan323",
+        "room_type": "bedroom",
+        "split": "val"
+      },
+      {
+        "scene": "FloorPlan324",
+        "room_type": "bedroom",
+        "split": "val"
+      },
+      {
+        "scene": "FloorPlan325",
+        "room_type": "bedroom",
+        "split": "val"
+      },
+      {
+        "scene": "FloorPlan421",
+        "room_type": "bathroom",
+        "split": "val"
+      },
+      {
+        "scene": "FloorPlan422",
+        "room_type": "bathroom",
+        "split": "val"
+      },
+      {
+        "scene": "FloorPlan423",
+        "room_type": "bathroom",
+        "split": "val"
+      },
+      {
+        "scene": "FloorPlan424",
+        "room_type": "bathroom",
+        "split": "val"
+      },
+      {
+        "scene": "FloorPlan425",
+        "room_type": "bathroom",
+        "split": "val"
+      }
+    ],
+    "test": [
+      {
+        "scene": "FloorPlan26",
+        "room_type": "kitchen",
+        "split": "test"
+      },
+      {
+        "scene": "FloorPlan27",
+        "room_type": "kitchen",
+        "split": "test"
+      },
+      {
+        "scene": "FloorPlan28",
+        "room_type": "kitchen",
+        "split": "test"
+      },
+      {
+        "scene": "FloorPlan29",
+        "room_type": "kitchen",
+        "split": "test"
+      },
+      {
+        "scene": "FloorPlan30",
+        "room_type": "kitchen",
+        "split": "test"
+      },
+      {
+        "scene": "FloorPlan226",
+        "room_type": "living_room",
+        "split": "test"
+      },
+      {
+        "scene": "FloorPlan227",
+        "room_type": "living_room",
+        "split": "test"
+      },
+      {
+        "scene": "FloorPlan228",
+        "room_type": "living_room",
+        "split": "test"
+      },
+      {
+        "scene": "FloorPlan229",
+        "room_type": "living_room",
+        "split": "test"
+      },
+      {
+        "scene": "FloorPlan230",
+        "room_type": "living_room",
+        "split": "test"
+      },
+      {
+        "scene": "FloorPlan326",
+        "room_type": "bedroom",
+        "split": "test"
+      },
+      {
+        "scene": "FloorPlan327",
+        "room_type": "bedroom",
+        "split": "test"
+      },
+      {
+        "scene": "FloorPlan328",
+        "room_type": "bedroom",
+        "split": "test"
+      },
+      {
+        "scene": "FloorPlan329",
+        "room_type": "bedroom",
+        "split": "test"
+      },
+      {
+        "scene": "FloorPlan330",
+        "room_type": "bedroom",
+        "split": "test"
+      },
+      {
+        "scene": "FloorPlan426",
+        "room_type": "bathroom",
+        "split": "test"
+      },
+      {
+        "scene": "FloorPlan427",
+        "room_type": "bathroom",
+        "split": "test"
+      },
+      {
+        "scene": "FloorPlan428",
+        "room_type": "bathroom",
+        "split": "test"
+      },
+      {
+        "scene": "FloorPlan429",
+        "room_type": "bathroom",
+        "split": "test"
+      },
+      {
+        "scene": "FloorPlan430",
+        "room_type": "bathroom",
+        "split": "test"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "frozen_master_task_sha256": "aba0627759611e4d260883beecc458af5e1a3eb773a6827babd46a338faaa2ec",
+  "methods": {
+    "vaod": {
+      "path": "/root/autodl-tmp/VAOD1/work/sensors_revision/outputs/procthor_ood/ood_40houses_400tasks_20261019/runs/full/summary.json",
+      "sha256": "6c058fca02299077c19f3fee4d0b8e1d5dc1c80a40eeaf69c1d1140b15f5b44b",
+      "values": {
+        "S@100": 0.5425,
+        "S@200": 0.645,
+        "S@300": 0.7
+      },
+      "num_episodes": 400
+    },
+    "random_feedback": {
+      "path": "/root/autodl-tmp/VAOD1/work/sensors_revision/outputs/procthor_ood/ood_40houses_400tasks_20261019/runs/random_feedback/summary.json",
+      "sha256": "23e9becd734df035216df5fbbfd36e2f0f51748c1fb7662e8eced24fe12ff2ac",
+      "values": {
+        "S@100": 0.34,
+        "S@200": 0.4325,
+        "S@300": 0.5025
+      },
+      "num_episodes": 400
+    },
+    "scan_advance": {
+      "path": "/root/autodl-tmp/VAOD1/work/sensors_revision/outputs/procthor_ood/ood_40houses_400tasks_20261019/runs/scan_advance/summary.json",
+      "sha256": "9470053c08cc3c0f07dbc3efa2303e75f0de99327deb4066a2648c527d4524aa",
+      "values": {
+        "S@100": 0.285,
+        "S@200": 0.3975,
+        "S@300": 0.47
+      },
+      "num_episodes": 400
+    },
+    "panonav_inspired": {
+      "path": "/root/autodl-tmp/VAOD1/work/sensors_revision/outputs/procthor_ood/ood_40houses_400tasks_20261019/runs/panonav_inspired/summary.json",
+      "sha256": "3fd4108d886d1828905954d77404b0af2a94b115862ad21dbe8c7678a46abeff",
+      "values": {
+        "S@100": 0.3725,
+        "S@200": 0.4025,
+        "S@300": 0.4025
+      },
+      "num_episodes": 400
+    }
+  }
+}

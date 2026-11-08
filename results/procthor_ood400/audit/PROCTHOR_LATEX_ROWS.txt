@@ -1,0 +1,4 @@
+OOD400 embclip_ported SUCCESS_COUNT [64, 64, 64] LATEX: EmbCLIP~\cite{khandelwal2022simple} & 16.00 & 16.00 & 16.00 & $-54.00$\\
+OOD400 clipnav_ported SUCCESS_COUNT [125, 129, 129] LATEX: CLIP-Nav~\cite{dorbala2022clip} & 31.25 & 32.25 & 32.25 & $-37.75$\\
+OOD400 cow_fbe_ported SUCCESS_COUNT [101, 103, 103] LATEX: CoW (RGB-D)~\cite{gadre2023cows} & 25.25 & 25.75 & 25.75 & $-44.25$\\
+NOTE: CoW uses RGB-D; Seq-CLIPNav is an independent category-goal reimplementation, not original REVERIE.

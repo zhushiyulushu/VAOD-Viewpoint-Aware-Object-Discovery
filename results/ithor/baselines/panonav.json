@@ -1,0 +1,65 @@
+{
+  "status": "COMPLETE",
+  "method": "PanoNav-inspired CLIP 4-view bounded-memory",
+  "type": "AUTHOR_REIMPLEMENTATION_NONOFFICIAL_NOT_ORIGINAL_PANONAV",
+  "split": "test",
+  "num_episodes": 800,
+  "workers": 2,
+  "total_executed_actions": 176467,
+  "failed_action_rate": 0.10994690225367916,
+  "privileged_simulator_metadata_to_policy": false,
+  "S@30": 0.23,
+  "PMean@30": 26.23,
+  "successes_at_30": 184,
+  "mean_discovery_step_success_only_at_30": 10.26086956521739,
+  "S@50": 0.26125,
+  "PMean@50": 41.30625,
+  "successes_at_50": 209,
+  "mean_discovery_step_success_only_at_50": 13.894736842105264,
+  "S@100": 0.27875,
+  "PMean@100": 77.69375,
+  "successes_at_100": 223,
+  "mean_discovery_step_success_only_at_100": 17.390134529147982,
+  "S@200": 0.28125,
+  "PMean@200": 149.69625,
+  "successes_at_200": 225,
+  "mean_discovery_step_success_only_at_200": 18.586666666666666,
+  "S@300": 0.285,
+  "PMean@300": 221.29875,
+  "successes_at_300": 228,
+  "mean_discovery_step_success_only_at_300": 21.346491228070175,
+  "per_room": {
+    "bathroom": {
+      "num_episodes": 200,
+      "S@30": 0.265,
+      "S@50": 0.315,
+      "S@100": 0.35,
+      "S@200": 0.355,
+      "S@300": 0.37
+    },
+    "bedroom": {
+      "num_episodes": 200,
+      "S@30": 0.225,
+      "S@50": 0.245,
+      "S@100": 0.265,
+      "S@200": 0.265,
+      "S@300": 0.265
+    },
+    "kitchen": {
+      "num_episodes": 200,
+      "S@30": 0.23,
+      "S@50": 0.27,
+      "S@100": 0.275,
+      "S@200": 0.275,
+      "S@300": 0.275
+    },
+    "living_room": {
+      "num_episodes": 200,
+      "S@30": 0.2,
+      "S@50": 0.215,
+      "S@100": 0.225,
+      "S@200": 0.23,
+      "S@300": 0.23
+    }
+  }
+}

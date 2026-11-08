@@ -1,0 +1,1620 @@
+{
+  "source_work": "work/",
+  "source_stage": "staged/",
+  "dest": "release/",
+  "verified_seed300": {
+    "42": 0.79375,
+    "7": 0.77,
+    "99": 0.81125
+  },
+  "frozen_task_sha256": "aba0627759611e4d260883beecc458af5e1a3eb773a6827babd46a338faaa2ec",
+  "files": [
+    {
+      "path": "run_final_three_ood_A.sh",
+      "sha256": "a0d906121be1cd1f63746c4430de7e3f807dfe26753b09953c7648ce34f22048",
+      "bytes": 884,
+      "source": "staged/run_final_three_ood_A.sh"
+    },
+    {
+      "path": "backup_final_ood400.sh",
+      "sha256": "aad33823ef78cd7cde6025ef38ce9e58aad5ebb1bbd8e14a284a2d6363524ffe",
+      "bytes": 1547,
+      "source": "staged/backup_final_ood400.sh"
+    },
+    {
+      "path": "ood3_check_frozen_core_on_A_20261026.py",
+      "sha256": "548ae0771e7f39bd35f569afeb91017621f0ac616521d5d5176859411c4dbb2d",
+      "bytes": 1035,
+      "source": "staged/ood3_check_frozen_core_on_A_20261026.py"
+    },
+    {
+      "path": "ood3_run_external_20261026.py",
+      "sha256": "76b863c9205ae8501d6048e5677835400ecdbfa3375e0ffe053b03ed0f57b49e",
+      "bytes": 14456,
+      "source": "staged/ood3_run_external_20261026.py"
+    },
+    {
+      "path": "ood3_merge_20261026.py",
+      "sha256": "71a5e40ae0f08723eb1302b10a17fb345277229c349a38f4278095039f813639",
+      "bytes": 2242,
+      "source": "staged/ood3_merge_20261026.py"
+    },
+    {
+      "path": "ood3_audit_20261026.py",
+      "sha256": "0855b4abb42dd4ee1b3deefdb029b82cf97dfe09263d6df1c50c15d528553571",
+      "bytes": 3820,
+      "source": "staged/ood3_audit_20261026.py"
+    },
+    {
+      "path": "ood3_run_on_A_20261026.sh",
+      "sha256": "6384f1f4b6c56fa773b2caa90cad877c99eaef9af8ba10a55ee6b401253fb87c",
+      "bytes": 5254,
+      "source": "staged/ood3_run_on_A_20261026.sh"
+    },
+    {
+      "path": "README.md",
+      "sha256": "4b08e081f63071b084809daa145e426c928beac09766f2af5781346de8c660b0",
+      "bytes": 6560,
+      "source": "staged/README.md"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "2b869bb97da11bdfd712ae00ce4697ee5ad630ea9ba452201a6d5ebe2a89f048",
+      "bytes": 714,
+      "source": "staged/.gitignore"
+    },
+    {
+      "path": "src/vaod/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "source": "staged/src/vaod/__init__.py"
+    },
+    {
+      "path": "src/vaod/data/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "source": "staged/src/vaod/data/__init__.py"
+    },
+    {
+      "path": "src/vaod/data/build_splits.py",
+      "sha256": "d7a8446059a4037592ead7164d68b8865ca1d30ce17c9e6b4a7e859e64d3129d",
+      "bytes": 2235,
+      "source": "staged/src/vaod/data/build_splits.py"
+    },
+    {
+      "path": "src/vaod/data/build_viewpoint_cache.py",
+      "sha256": "97a92d33cca68128b3ff38df4f292e6c297b1d23ba524ea1b8bc871ffa88629b",
+      "bytes": 7253,
+      "source": "staged/src/vaod/data/build_viewpoint_cache.py"
+    },
+    {
+      "path": "src/vaod/data/sample_episodes.py",
+      "sha256": "a7457f34e1ab51f5ef5340fc4b386424e0bf6b7ec98135b8004e924c8594960e",
+      "bytes": 6840,
+      "source": "staged/src/vaod/data/sample_episodes.py"
+    },
+    {
+      "path": "src/vaod/data/scan_object_types.py",
+      "sha256": "1b10eb803522702187ca676dc00188f1e735e324615d3a5c6ba769455cae23d8",
+      "bytes": 5318,
+      "source": "staged/src/vaod/data/scan_object_types.py"
+    },
+    {
+      "path": "src/vaod/eval/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "source": "staged/src/vaod/eval/__init__.py"
+    },
+    {
+      "path": "src/vaod/eval/cache_env.py",
+      "sha256": "d454df20ffbfedfbb797155e8c870bd2267fd173e9cd1bc46b2eac6b7f72244d",
+      "bytes": 6675,
+      "source": "staged/src/vaod/eval/cache_env.py"
+    },
+    {
+      "path": "src/vaod/eval/diagnose.py",
+      "sha256": "2f7e91d52d6c9d736e7a9c8c1519d010640a2bfcb1182cebec918da260cf9179",
+      "bytes": 2392,
+      "source": "staged/src/vaod/eval/diagnose.py"
+    },
+    {
+      "path": "src/vaod/eval/evaluate_ablations.py",
+      "sha256": "d03a6e90f0a0af60903e522d4ad0457c568348f281c3f75bcc78069ff660fa4d",
+      "bytes": 9987,
+      "source": "staged/src/vaod/eval/evaluate_ablations.py"
+    },
+    {
+      "path": "src/vaod/eval/evaluate_comparisons.py",
+      "sha256": "f1e1000e62efd6f3c72cd75a67172b0685211fee736a9716870bbc8a0880fef0",
+      "bytes": 21743,
+      "source": "staged/src/vaod/eval/evaluate_comparisons.py"
+    },
+    {
+      "path": "src/vaod/eval/evaluate_vaod.py",
+      "sha256": "91b88f37516dffffd29a182fcce4380819adf981b0e5c9073c89ef69ac586487",
+      "bytes": 7738,
+      "source": "staged/src/vaod/eval/evaluate_vaod.py"
+    },
+    {
+      "path": "src/vaod/eval/summarize_multiseed.py",
+      "sha256": "1548d3c73a35c9d58c9b3cc79fe62692605b2d9b379a8a6dd8789047ef8871f5",
+      "bytes": 2965,
+      "source": "staged/src/vaod/eval/summarize_multiseed.py"
+    },
+    {
+      "path": "src/vaod/eval/summarize_results.py",
+      "sha256": "5849874701369bf12a2dff7fb753187eeb9f2615b1eaab665d558321b8800d30",
+      "bytes": 6714,
+      "source": "staged/src/vaod/eval/summarize_results.py"
+    },
+    {
+      "path": "src/vaod/models/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "source": "staged/src/vaod/models/__init__.py"
+    },
+    {
+      "path": "src/vaod/models/extract_rgb_features.py",
+      "sha256": "9c832ddf998084dc3ad6ac8e24a7e473cc9935a9515a4df14d76389e962a5b94",
+      "bytes": 6440,
+      "source": "staged/src/vaod/models/extract_rgb_features.py"
+    },
+    {
+      "path": "src/vaod/models/train_onestep_ranker.py",
+      "sha256": "6b9f26e51fe6ceb421cf1e32d7433f9d356d21f355dc4a4a93c87b3c32883990",
+      "bytes": 1094,
+      "source": "staged/src/vaod/models/train_onestep_ranker.py"
+    },
+    {
+      "path": "src/vaod/models/train_sequence_policy.py",
+      "sha256": "d48861a84fcde5ad3dd11d51ff7e78c8f88292d27a8cb5d254bbe1cd5bd356a6",
+      "bytes": 20872,
+      "source": "staged/src/vaod/models/train_sequence_policy.py"
+    },
+    {
+      "path": "src/vaod/models/train_vaod_ranker.py",
+      "sha256": "74712a318fa9de13f7897675e26de065516547b04091ee7e38563afc07e5151e",
+      "bytes": 14068,
+      "source": "staged/src/vaod/models/train_vaod_ranker.py"
+    },
+    {
+      "path": "src/vaod/teacher/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "source": "staged/src/vaod/teacher/__init__.py"
+    },
+    {
+      "path": "src/vaod/teacher/compute_episode_teacher_values.py",
+      "sha256": "29f7ac5367647ffed6adf752bd6077c2aacda0ca05cdeebedc9bf4c1b3d1942a",
+      "bytes": 5241,
+      "source": "staged/src/vaod/teacher/compute_episode_teacher_values.py"
+    },
+    {
+      "path": "src/vaod/teacher/compute_teacher_values.py",
+      "sha256": "f5224c666e7db62b7578b7170af24621854fb569927f3ad455bcfcb8d24aa483",
+      "bytes": 9778,
+      "source": "staged/src/vaod/teacher/compute_teacher_values.py"
+    },
+    {
+      "path": "src/vaod/thor/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "source": "staged/src/vaod/thor/__init__.py"
+    },
+    {
+      "path": "src/vaod/thor/controller.py",
+      "sha256": "f847d31cd0ce7969d710fec83dcb3866aaf2303de69d213e6e3aa4f12e7ca39f",
+      "bytes": 2212,
+      "source": "staged/src/vaod/thor/controller.py"
+    },
+    {
+      "path": "src/vaod/thor/smoke_test.py",
+      "sha256": "ba2ab79490a00dfeef4d90d18469d5b1d583240cb4e4706c38bc24994c39ec53",
+      "bytes": 2477,
+      "source": "staged/src/vaod/thor/smoke_test.py"
+    },
+    {
+      "path": "src/vaod/thor/visibility.py",
+      "sha256": "03b0db6e1ab712df7f7d39ffdb7548e234f5e7d2b7d484220a4751a6f2c3ec49",
+      "bytes": 2431,
+      "source": "staged/src/vaod/thor/visibility.py"
+    },
+    {
+      "path": "src/vaod/utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "source": "staged/src/vaod/utils/__init__.py"
+    },
+    {
+      "path": "src/vaod/utils/io.py",
+      "sha256": "fdfec5d75da95868a89add46331bde9fd095271bdbff66dc44847fbd8c3a8927",
+      "bytes": 4710,
+      "source": "staged/src/vaod/utils/io.py"
+    },
+    {
+      "path": "src/vaod/utils/seeding.py",
+      "sha256": "8ccc2b249f0f8d0a25a57a5423364bf8f7cc578db0dda8d8cffc7123fe73077e",
+      "bytes": 660,
+      "source": "staged/src/vaod/utils/seeding.py"
+    },
+    {
+      "path": "src/vaod/viz/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "source": "staged/src/vaod/viz/__init__.py"
+    },
+    {
+      "path": "src/vaod/viz/plot_results.py",
+      "sha256": "1a02129c17c645230dc7805bee7696e6082099c708c16b211617201f052126db",
+      "bytes": 12381,
+      "source": "staged/src/vaod/viz/plot_results.py"
+    },
+    {
+      "path": "src/vaod/viz/render_case_gifs.py",
+      "sha256": "ea3fdef4f7779221dde615cc81b9e674ebb8bc7ba605585b2f6a9e31a2d9f945",
+      "bytes": 2293,
+      "source": "staged/src/vaod/viz/render_case_gifs.py"
+    },
+    {
+      "path": "src/vaod/viz/render_case_videos.py",
+      "sha256": "2ef2add2b966f4f3c978f90c039b42488777679bb553106afeaf7093d29c8d05",
+      "bytes": 2420,
+      "source": "staged/src/vaod/viz/render_case_videos.py"
+    },
+    {
+      "path": "src/vaod/viz/render_paper_case_panels.py",
+      "sha256": "33c4c26b16b6467ecd4f1aae63c5b9301409979ef606e80d06c4b052c1e4efe3",
+      "bytes": 12900,
+      "source": "staged/src/vaod/viz/render_paper_case_panels.py"
+    },
+    {
+      "path": "src/vaod/viz/render_topdown.py",
+      "sha256": "0e1c44bccaf0fb0a2988d124496357bb6271bb1ab2661a48e5c694c8ffdfe232",
+      "bytes": 12424,
+      "source": "staged/src/vaod/viz/render_topdown.py"
+    },
+    {
+      "path": "src/vaod/viz/render_vaod_case_studies.py",
+      "sha256": "4d5454836e68661557ad9f9fcee618826be2c379d1cf4ea480277467993dc2d9",
+      "bytes": 11664,
+      "source": "staged/src/vaod/viz/render_vaod_case_studies.py"
+    },
+    {
+      "path": "src/vaod/viz/select_cases.py",
+      "sha256": "e1e774a53f82aa3bace17a1f0ba170fea4018de8a6e0d4539bf3c5eb02ac9d56",
+      "bytes": 2250,
+      "source": "staged/src/vaod/viz/select_cases.py"
+    },
+    {
+      "path": "src/vaod/viz/select_paper_cases.py",
+      "sha256": "529cd57a97411fdad04a20e32218fab8b43f2adbe5baa3a134d0f53c2aa4c8ae",
+      "bytes": 4301,
+      "source": "staged/src/vaod/viz/select_paper_cases.py"
+    },
+    {
+      "path": "sensors_revision/src/__init__.py",
+      "sha256": "d4561032571a10aba00fba92d7b5efffacbf0eb923d93bcf767714787bbfe92e",
+      "bytes": 44,
+      "source": "staged/sensors_revision/src/__init__.py"
+    },
+    {
+      "path": "sensors_revision/src/audit_pilot_data.py",
+      "sha256": "7f0c4e780749219a94df72e29a4d48840bbedc3902ef30f10347d32cb7b220a1",
+      "bytes": 13320,
+      "source": "staged/sensors_revision/src/audit_pilot_data.py"
+    },
+    {
+      "path": "sensors_revision/src/build_preference_labels.py",
+      "sha256": "256712d4f42c896326198c036ede8c32b151e8ac3284d44580d7a86f04ee6357",
+      "bytes": 18630,
+      "source": "staged/sensors_revision/src/build_preference_labels.py"
+    },
+    {
+      "path": "sensors_revision/src/vaod_heldout_val760_20261025.py",
+      "sha256": "bc1a8188c6e4ce8ad8f9c412d9a7d7f6d719ee1be8b5df7f0185ae3b86e1a895",
+      "bytes": 7417,
+      "source": "staged/sensors_revision/src/vaod_heldout_val760_20261025.py"
+    },
+    {
+      "path": "sensors_revision/src/build_teacher_trajectories.py",
+      "sha256": "5b0f11594dfeecce26d8b227199ae5fe22ae385da1550ac667c30c0f2dc7dd38",
+      "bytes": 24126,
+      "source": "staged/sensors_revision/src/build_teacher_trajectories.py"
+    },
+    {
+      "path": "sensors_revision/src/check_live_cache_consistency.py",
+      "sha256": "eb30606be34ed823a212fa752124250b306cadd52b6a4adb452dad8583644a2e",
+      "bytes": 6347,
+      "source": "staged/sensors_revision/src/check_live_cache_consistency.py"
+    },
+    {
+      "path": "sensors_revision/src/check_live_cache_consistency_v2.py",
+      "sha256": "792bddefc5df35e49b5df714b368cf7fe8619fc080caa61e648844bb884683be",
+      "bytes": 6652,
+      "source": "staged/sensors_revision/src/check_live_cache_consistency_v2.py"
+    },
+    {
+      "path": "sensors_revision/src/collect_scene_inventory_v2.py",
+      "sha256": "0cf705213e821d33688909c8e3533734fcccb3c6492fd201246d0795f3dc9262",
+      "bytes": 4008,
+      "source": "staged/sensors_revision/src/collect_scene_inventory_v2.py"
+    },
+    {
+      "path": "sensors_revision/src/convert_object_inventory.py",
+      "sha256": "23df99f67c6fe888c76452575555109175f56e15859bf3354822de3af4dfb623",
+      "bytes": 6387,
+      "source": "staged/sensors_revision/src/convert_object_inventory.py"
+    },
+    {
+      "path": "sensors_revision/src/vaod_budget300_metrics_v2.py",
+      "sha256": "b542836faa17addd3aa051246347e435b2fb3829c02e84078640c5da86cdf7a6",
+      "bytes": 1709,
+      "source": "staged/sensors_revision/src/vaod_budget300_metrics_v2.py"
+    },
+    {
+      "path": "sensors_revision/src/evaluate_classic_controls_20261019.py",
+      "sha256": "31b7b89dcb893dc722b8f6a8ac23ee850367f239f5f25774b4468708e0a9677f",
+      "bytes": 5728,
+      "source": "staged/sensors_revision/src/evaluate_classic_controls_20261019.py"
+    },
+    {
+      "path": "sensors_revision/src/vaod_ablation_policy_20261018.py",
+      "sha256": "316ee787838f23598f6d15c3892b36ab2ceeebb81a55cb1fd337cebe4a6c5a66",
+      "bytes": 4601,
+      "source": "staged/sensors_revision/src/vaod_ablation_policy_20261018.py"
+    },
+    {
+      "path": "sensors_revision/src/evaluate_literature_adapted_20261024.py",
+      "sha256": "d1705f46ee72e6be272234e5a7811f5fe5929c4a54ab082d79d5dd70167d9a5c",
+      "bytes": 8230,
+      "source": "staged/sensors_revision/src/evaluate_literature_adapted_20261024.py"
+    },
+    {
+      "path": "sensors_revision/src/vaod_longmem_policy_v1.py",
+      "sha256": "3e11e890c18d3f0a83ebee6f2cebdd3df02ecd192f53ffbfa37ab8dff1a20619",
+      "bytes": 3341,
+      "source": "staged/sensors_revision/src/vaod_longmem_policy_v1.py"
+    },
+    {
+      "path": "sensors_revision/src/evaluate_live_rgb_ablation_20261018.py",
+      "sha256": "5eb660b590136e17a7e381f651bb2980ba0e247c5fa0b154b968d05a1bb8aa72",
+      "bytes": 8761,
+      "source": "staged/sensors_revision/src/evaluate_live_rgb_ablation_20261018.py"
+    },
+    {
+      "path": "sensors_revision/src/vaod_longmem_policy_v2.py",
+      "sha256": "11dd5e18f9aa9560010a45b7be858631194b319fcfaaae4894d5ad0426bcd775",
+      "bytes": 3518,
+      "source": "staged/sensors_revision/src/vaod_longmem_policy_v2.py"
+    },
+    {
+      "path": "sensors_revision/src/evaluate_live_rgb_ablation_A4A5_20261019.py",
+      "sha256": "c5e5975c924580adaa3bd4aeb6cdd7c134d64ca85991dd53869aca4541f4dd8f",
+      "bytes": 9126,
+      "source": "staged/sensors_revision/src/evaluate_live_rgb_ablation_A4A5_20261019.py"
+    },
+    {
+      "path": "sensors_revision/src/evaluate_live_rgb_longmem_test_v1.py",
+      "sha256": "f445973fd19dbc7f934e898cb5acc11dcd4d212dedee85ed93b2be0b66b3477d",
+      "bytes": 9468,
+      "source": "staged/sensors_revision/src/evaluate_live_rgb_longmem_test_v1.py"
+    },
+    {
+      "path": "sensors_revision/src/evaluate_live_rgb_longmem_v1.py",
+      "sha256": "2b3f6822f19dc45900388cebb97f89ec4ceb307b3d33f717a511393ae08427be",
+      "bytes": 8617,
+      "source": "staged/sensors_revision/src/evaluate_live_rgb_longmem_v1.py"
+    },
+    {
+      "path": "sensors_revision/src/evaluate_live_rgb_longmem_v2.py",
+      "sha256": "1734a671f9e829b2c9a08fd0961166e1123d32f64bb012f3a87a6fa8db945258",
+      "bytes": 8769,
+      "source": "staged/sensors_revision/src/evaluate_live_rgb_longmem_v2.py"
+    },
+    {
+      "path": "sensors_revision/src/evaluate_live_rgb_longmem_v3.py",
+      "sha256": "ab580e7958c97b018d8de9518c56ac9b6223ad72460782655a5e2032597c2c9c",
+      "bytes": 8722,
+      "source": "staged/sensors_revision/src/evaluate_live_rgb_longmem_v3.py"
+    },
+    {
+      "path": "sensors_revision/src/evaluate_live_rgb_longmem_v4.py",
+      "sha256": "189babfd0259f76b25559ebc8c123b0e2cafadb53b3d9b6d4dd712152565a4ad",
+      "bytes": 8697,
+      "source": "staged/sensors_revision/src/evaluate_live_rgb_longmem_v4.py"
+    },
+    {
+      "path": "sensors_revision/src/vaod_longmem_policy_v3.py",
+      "sha256": "f7de7a76896334e01e7722852bffb5bc553dc7611bf19afa7f23bc082dc0cb67",
+      "bytes": 5236,
+      "source": "staged/sensors_revision/src/vaod_longmem_policy_v3.py"
+    },
+    {
+      "path": "sensors_revision/src/evaluate_live_rgb_longmem_v4_test_frozen.py",
+      "sha256": "bfcd5f3bef42719fd39691b2146b462bc5fc6cb6522e1e07fb78d3b6f03850a3",
+      "bytes": 8753,
+      "source": "staged/sensors_revision/src/evaluate_live_rgb_longmem_v4_test_frozen.py"
+    },
+    {
+      "path": "sensors_revision/src/evaluate_live_rgb_multibudget_v2.py",
+      "sha256": "0b911e594a15b6c21e2a96e00ce286bb40b0d8c837f12765193b16856e1896f2",
+      "bytes": 15628,
+      "source": "staged/sensors_revision/src/evaluate_live_rgb_multibudget_v2.py"
+    },
+    {
+      "path": "sensors_revision/src/vaod_multibudget_metrics_v2.py",
+      "sha256": "1f70e629858c25c7785079763e916ce1da1cf552f9adefcc0157f0fca8123960",
+      "bytes": 2668,
+      "source": "staged/sensors_revision/src/vaod_multibudget_metrics_v2.py"
+    },
+    {
+      "path": "sensors_revision/src/evaluate_live_rgb_pref_budget300_v2.py",
+      "sha256": "931a88d2a07a7807c2d20ec78fcbf5bbc92100396d8f49c3447275633769cb82",
+      "bytes": 15689,
+      "source": "staged/sensors_revision/src/evaluate_live_rgb_pref_budget300_v2.py"
+    },
+    {
+      "path": "sensors_revision/src/vaod_panonav_inspired_20261019.py",
+      "sha256": "f27afd4b937b0ea9cfe8abc3933dd4a7c7c732e394d1b3df58af657e019fe254",
+      "bytes": 5791,
+      "source": "staged/sensors_revision/src/vaod_panonav_inspired_20261019.py"
+    },
+    {
+      "path": "sensors_revision/src/evaluate_live_rgb_recovery_budget300_v2.py",
+      "sha256": "eff41847aeffe6d5bd38aee8b002a6788df082cf79d1c905c8ce03860848dfc5",
+      "bytes": 8155,
+      "source": "staged/sensors_revision/src/evaluate_live_rgb_recovery_budget300_v2.py"
+    },
+    {
+      "path": "sensors_revision/src/evaluate_live_rgb_recovery_v1.py",
+      "sha256": "84189d21115089d21eac22343bba026be4f2c994b205913691fa4813f92dbf00",
+      "bytes": 8044,
+      "source": "staged/sensors_revision/src/evaluate_live_rgb_recovery_v1.py"
+    },
+    {
+      "path": "sensors_revision/src/evaluate_live_rgb_v1.py",
+      "sha256": "ffd290e1e2e643013fae6d53142e1a3406e9547d454e8d7a348cb9142fd0f2ca",
+      "bytes": 14389,
+      "source": "staged/sensors_revision/src/evaluate_live_rgb_v1.py"
+    },
+    {
+      "path": "sensors_revision/src/vaod_preference_input_ablations_20261019.py",
+      "sha256": "5ad57a5f643b39ff91ae403b1f6d9862657d34dfff226a4e01620a39994b93aa",
+      "bytes": 4940,
+      "source": "staged/sensors_revision/src/vaod_preference_input_ablations_20261019.py"
+    },
+    {
+      "path": "sensors_revision/src/evaluate_panonav_inspired_20261019.py",
+      "sha256": "d2492088ccf006b2028f1a1844f3b2488a6ed0f841fbd5f5569804fd2e30bcb2",
+      "bytes": 5094,
+      "source": "staged/sensors_revision/src/evaluate_panonav_inspired_20261019.py"
+    },
+    {
+      "path": "sensors_revision/src/evaluate_sensor_safe_policy.py",
+      "sha256": "71dc69d797ffa73160745099b283b8988359359adcf3fb37ebccd8aead9c6568",
+      "bytes": 12146,
+      "source": "staged/sensors_revision/src/evaluate_sensor_safe_policy.py"
+    },
+    {
+      "path": "sensors_revision/src/vaod_recovery_policy_v1.py",
+      "sha256": "dfe768e3c98584860300cfa63ea8d710f2c99d92d993c9dff0be6b16c47ca76f",
+      "bytes": 2924,
+      "source": "staged/sensors_revision/src/vaod_recovery_policy_v1.py"
+    },
+    {
+      "path": "sensors_revision/src/evaluate_sensor_safe_policy_diagnostic_v2.py",
+      "sha256": "2f8aea805864b24609f33382082efdcc4049779b5f9ab9aafdd6845e3bc722cc",
+      "bytes": 8665,
+      "source": "staged/sensors_revision/src/evaluate_sensor_safe_policy_diagnostic_v2.py"
+    },
+    {
+      "path": "sensors_revision/src/extract_rgb_features.py",
+      "sha256": "c9e57a2afb5034fbc7abb1bd731b2909573bc7e059e1f44ab73c759b2912a707",
+      "bytes": 8266,
+      "source": "staged/sensors_revision/src/extract_rgb_features.py"
+    },
+    {
+      "path": "sensors_revision/src/navigation_diagnostics_utils.py",
+      "sha256": "dfdb776d3b0e6f99a265d061846e779a9e6888aee4e1de084992468567bdcb40",
+      "bytes": 1355,
+      "source": "staged/sensors_revision/src/navigation_diagnostics_utils.py"
+    },
+    {
+      "path": "sensors_revision/src/oracle_replay_diagnostics_v2.py",
+      "sha256": "588c6021437fa221cc202b4e44f00a32067df7776b332d96810a70ee1d08ff3f",
+      "bytes": 4255,
+      "source": "staged/sensors_revision/src/oracle_replay_diagnostics_v2.py"
+    },
+    {
+      "path": "sensors_revision/src/sensor_policy_interface.py",
+      "sha256": "7a8495ec476eed2c186cccaf12c7bd52f91447cc2b6dc79d58e07adc74f8a9d2",
+      "bytes": 6425,
+      "source": "staged/sensors_revision/src/sensor_policy_interface.py"
+    },
+    {
+      "path": "sensors_revision/src/train_clear_view_preference.py",
+      "sha256": "0bd3c3a935c51b5f11f4bd16b319258c3355c9d02dc12a37d7ab89a371a9b659",
+      "bytes": 28385,
+      "source": "staged/sensors_revision/src/train_clear_view_preference.py"
+    },
+    {
+      "path": "sensors_revision/src/train_clear_view_preference_v40.py",
+      "sha256": "dfcde6f03e9923be49c73c0735f0ad02024a15d805cdf6043d2967fa40f3bfac",
+      "bytes": 28958,
+      "source": "staged/sensors_revision/src/train_clear_view_preference_v40.py"
+    },
+    {
+      "path": "sensors_revision/src/vaod_v4_test_protocol_20261018.py",
+      "sha256": "74383f02de08f89d5cadc39feb921fe4bd8f7bf5cf0497398d5d7bc88d19e19c",
+      "bytes": 2678,
+      "source": "staged/sensors_revision/src/vaod_v4_test_protocol_20261018.py"
+    },
+    {
+      "path": "sensors_revision/src/train_evidence_balanced_train80_v1.py",
+      "sha256": "8c11c1efd3e7d0f14739d23a27132b065687dc19a46b78b0d3ccfd829374761c",
+      "bytes": 8676,
+      "source": "staged/sensors_revision/src/train_evidence_balanced_train80_v1.py"
+    },
+    {
+      "path": "sensors_revision/src/train_evidence_balanced_v41.py",
+      "sha256": "241248715bcd7d346c6ff5739acd950ed531884128eda6d7a034f32dc0010144",
+      "bytes": 8664,
+      "source": "staged/sensors_revision/src/train_evidence_balanced_v41.py"
+    },
+    {
+      "path": "sensors_revision/src/train_feasibility_train80_v1.py",
+      "sha256": "e88ebdb154af5f4004d529eb856479bf12ea08bbf5964725c7aa515d4ebb5d97",
+      "bytes": 8312,
+      "source": "staged/sensors_revision/src/train_feasibility_train80_v1.py"
+    },
+    {
+      "path": "sensors_revision/src/vaod_classic_control_policy_20261019.py",
+      "sha256": "58eae6a75ad8eb41e98db72229ec33a2c52b1514e0ceb6c4edb57fb63977f47b",
+      "bytes": 1800,
+      "source": "staged/sensors_revision/src/vaod_classic_control_policy_20261019.py"
+    },
+    {
+      "path": "sensors_revision/src/vaod_coverage_policy_v4.py",
+      "sha256": "5223ec99c31d2fd56bf6edc8bf41bfc4568d22ca53334fc3b2eb1ce2326fcc6b",
+      "bytes": 4285,
+      "source": "staged/sensors_revision/src/vaod_coverage_policy_v4.py"
+    },
+    {
+      "path": "sensors_revision/src/paper_aligned_policies_20261025.py",
+      "sha256": "0104de3ff85f65d7441226f5782d5f16a2d8b08972ebfa366c223fe915013e11",
+      "bytes": 7485,
+      "source": "staged/sensors_revision/src/paper_aligned_policies_20261025.py"
+    },
+    {
+      "path": "sensors_revision/src/vaod_literature_adapted_policies_20261024.py",
+      "sha256": "4d7096b7900e5736b5d1a706b2b853b20cfb97914631d3d96c4e365a00c0174a",
+      "bytes": 9258,
+      "source": "staged/sensors_revision/src/vaod_literature_adapted_policies_20261024.py"
+    },
+    {
+      "path": "sensors_revision/src/evaluate_paper_aligned_20261025.py",
+      "sha256": "c4a34425f60494eb390a3b97652aceaa02f1a4ddcd3756552f5a97dc983656b5",
+      "bytes": 8317,
+      "source": "staged/sensors_revision/src/evaluate_paper_aligned_20261025.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_run_train80_unseen19_v1.sh",
+      "sha256": "962789591adde3d22534c43648c465d2e56b4e6bb13ea9fd42d07cd4c15ecdea",
+      "bytes": 3071,
+      "source": "staged/sensors_revision/scripts/vaod_run_train80_unseen19_v1.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_A4A5_autochain_20261019.sh",
+      "sha256": "4f737297652394cc7b20417c6d54320fb6494fc70a39d38a5e4b8b8bfafbe7d3",
+      "bytes": 2021,
+      "source": "staged/sensors_revision/scripts/vaod_A4A5_autochain_20261019.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_run_train80_v1.sh",
+      "sha256": "b3210471ecd4f87a3494265212d23d79bbc611b880f09004bb7f219aea29f490",
+      "bytes": 2780,
+      "source": "staged/sensors_revision/scripts/vaod_run_train80_v1.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_A4A5_collect_20261019.py",
+      "sha256": "c075d8e44507afd44c71e8f6876ee63dd6e44d5108c42635b11a856d1f6f5864",
+      "bytes": 1769,
+      "source": "staged/sensors_revision/scripts/vaod_A4A5_collect_20261019.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_v4_test800_run_frozen.sh",
+      "sha256": "11e8c91e55a5bd1c51b2fba74434e77fa1bf47dc4e7bc6dad10ffae9865ba5c1",
+      "bytes": 1720,
+      "source": "staged/sensors_revision/scripts/vaod_v4_test800_run_frozen.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_A4A5_eval_20261019.sh",
+      "sha256": "ac22f5080c3008bb8d25a23c80ffa1ca92bfde6e34340b9cc6eacf6f242637ec",
+      "bytes": 2239,
+      "source": "staged/sensors_revision/scripts/vaod_A4A5_eval_20261019.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_supervision_batch_v1.py",
+      "sha256": "655ae5d6792ba0d229958d4b9fd127639b51a7e3a76c3277a4380042af1546f0",
+      "bytes": 16280,
+      "source": "staged/sensors_revision/scripts/vaod_supervision_batch_v1.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_ablation_chain_20261018.sh",
+      "sha256": "12dade23abae43af3b58d8c5aad95cde21e98e2180ed14ea9732126715f658c9",
+      "bytes": 567,
+      "source": "staged/sensors_revision/scripts/vaod_ablation_chain_20261018.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_supervision_remaining40_v3.py",
+      "sha256": "b846d307e1eced2532bcbd1d599b0a8892e81959b0216a6167141963b70e9bd7",
+      "bytes": 16315,
+      "source": "staged/sensors_revision/scripts/vaod_supervision_remaining40_v3.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_ablation_merge_20261018.py",
+      "sha256": "c146301562ab618a142cb35b2d0886cf16437abdce8280b3d1b7961e15b5830b",
+      "bytes": 3574,
+      "source": "staged/sensors_revision/scripts/vaod_ablation_merge_20261018.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_train80_failure_audit_v1.py",
+      "sha256": "062ad9f56a3a2451c9f6c139cc31b78bbb51965e7bd244dad69aa6b253c0c3ab",
+      "bytes": 9832,
+      "source": "staged/sensors_revision/scripts/vaod_train80_failure_audit_v1.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_ablation_run_20261018.sh",
+      "sha256": "0f8690b3798ff5910b5d2cc304b8874e65adbea2050e1c7465598438863a510e",
+      "bytes": 2228,
+      "source": "staged/sensors_revision/scripts/vaod_ablation_run_20261018.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_v4_test800_seed7_99_20261018.py",
+      "sha256": "fea06db065ebf0a178973b8fafd64af4b12c4a82feaa6c8085cb3dccf5dfca00",
+      "bytes": 12332,
+      "source": "staged/sensors_revision/scripts/vaod_v4_test800_seed7_99_20261018.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_audit_multibudget_v2.py",
+      "sha256": "6230c18b2742ce8a60de7f3ac54ad0a17734f9a56a0141f7c5da4ff8dc9b5012",
+      "bytes": 3691,
+      "source": "staged/sensors_revision/scripts/vaod_audit_multibudget_v2.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_train80_preflight_v1.py",
+      "sha256": "e3687a9958e58fd46fc90bd2d3b302b82f43b93cf69972210dbc482ea472c937",
+      "bytes": 2549,
+      "source": "staged/sensors_revision/scripts/vaod_train80_preflight_v1.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_build_evidence_train80_v1.py",
+      "sha256": "339ecf0df0083d6dc9ff917b0ac874e315f5115fdc93721cec03e8a31f1e9748",
+      "bytes": 8540,
+      "source": "staged/sensors_revision/scripts/vaod_build_evidence_train80_v1.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_v4_test800_shard_frozen.py",
+      "sha256": "c528fbd9505b5507f5507572e5724da150e1effb284ef33833ead0f8f8c53f1d",
+      "bytes": 2072,
+      "source": "staged/sensors_revision/scripts/vaod_v4_test800_shard_frozen.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_build_evidence_v41.py",
+      "sha256": "356bcb72b9a32314bc1cce57f9c0eaea8fdb7c68ab038739a950a77a757eea3c",
+      "bytes": 8257,
+      "source": "staged/sensors_revision/scripts/vaod_build_evidence_v41.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_train_extra_seeds_v1.sh",
+      "sha256": "0cf622e7d42ae2880455673d2af107b0375009e04163dd174cb2122053444e6a",
+      "bytes": 1885,
+      "source": "staged/sensors_revision/scripts/vaod_train_extra_seeds_v1.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_classic_chain_20261019.sh",
+      "sha256": "7d8fbe7525e07a41af806e9bf173de38faea7ed121d313b4a6c2f1348ff0c651",
+      "bytes": 950,
+      "source": "staged/sensors_revision/scripts/vaod_classic_chain_20261019.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_train_preference_ablation_20261019.py",
+      "sha256": "fa0909dc850e8756dc972ffdfffb7265ba0c323b76ef083e8333c1dcfd8c430b",
+      "bytes": 4508,
+      "source": "staged/sensors_revision/scripts/vaod_train_preference_ablation_20261019.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_classic_merge_20261019.py",
+      "sha256": "e0b4e53d1ecd15577b03dfe42be1596e8625feae67708b1cf4bd48e0fecb83e7",
+      "bytes": 3351,
+      "source": "staged/sensors_revision/scripts/vaod_classic_merge_20261019.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_classic_one_20261019.sh",
+      "sha256": "2d417be6e90080005fe4cc16fbd9623db292f8ec741aa5a465c72f4fdebe1294",
+      "bytes": 1935,
+      "source": "staged/sensors_revision/scripts/vaod_classic_one_20261019.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_train_rgb_batch_v2.py",
+      "sha256": "afb8cd0572cb29c2edeec31d2dc0921e2b4e56aa96a449d8ff8fa29117ae9350",
+      "bytes": 14110,
+      "source": "staged/sensors_revision/scripts/vaod_train_rgb_batch_v2.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_classic_test_shards_20261019.py",
+      "sha256": "3dd6d8644d6e55d0a585f5f1ff206fe92f0c8274c61d96f6392b62cd098db9f0",
+      "bytes": 1206,
+      "source": "staged/sensors_revision/scripts/vaod_classic_test_shards_20261019.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_train_rgb_remaining40_v3.py",
+      "sha256": "c8da7958dc51f8ef46d2b8ad0e584fc7299fced142b875797027153de567aa10",
+      "bytes": 14764,
+      "source": "staged/sensors_revision/scripts/vaod_train_rgb_remaining40_v3.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_classic_testonly_20261019.sh",
+      "sha256": "4f33d1d63c920d4aa537a56a3262af242ca98d38ce3cdbc6b5f018978ec25442",
+      "bytes": 1019,
+      "source": "staged/sensors_revision/scripts/vaod_classic_testonly_20261019.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_scope_sensitivity_v2.py",
+      "sha256": "e360eb0e079bd7ed6cfa15483e7f4c70e230fd77eed15182e1068ea32592de8f",
+      "bytes": 5015,
+      "source": "staged/sensors_revision/scripts/vaod_scope_sensitivity_v2.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_closed_container_scope_audit_v1.py",
+      "sha256": "1cb760019a0711a354138dd8336f430c15ba5c0f255206b7697a1c4290075a31",
+      "bytes": 5630,
+      "source": "staged/sensors_revision/scripts/vaod_closed_container_scope_audit_v1.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_v3_merge_shards.py",
+      "sha256": "653afc196fb1b7bb283fcc6d2e128cf228df37e52136d6b00baa36cc844372a2",
+      "bytes": 2494,
+      "source": "staged/sensors_revision/scripts/vaod_v3_merge_shards.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_compare_train80_val760_v1.py",
+      "sha256": "0e4d8a6d7a0fb3db964fd57b297668ac99335d94aa377c01ddf7fcb8c37b6a4d",
+      "bytes": 7080,
+      "source": "staged/sensors_revision/scripts/vaod_compare_train80_val760_v1.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_v2_preflight.py",
+      "sha256": "f8016870f475a282fb4a0adf2179c0ca71e637206565e22f56286caf2a608c6c",
+      "bytes": 1517,
+      "source": "staged/sensors_revision/scripts/vaod_v2_preflight.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_compare_unseen_val_v1.py",
+      "sha256": "84c83d8c9cdb5511a1eeefdb443a6eee344eebe4ce74cbb3868951378fc0449c",
+      "bytes": 4417,
+      "source": "staged/sensors_revision/scripts/vaod_compare_unseen_val_v1.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_val_extra_seeds_v1.sh",
+      "sha256": "1d916e0fbff8c30d38c4e3a022044e53eb2e4db4eea16b138589672c8de931b0",
+      "bytes": 1615,
+      "source": "staged/sensors_revision/scripts/vaod_val_extra_seeds_v1.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_compile_train40_v1.py",
+      "sha256": "2b30e7ae17f993c7ca7152083e166ec4f4597cc3fbc2cf0e17634f1ee431775a",
+      "bytes": 13798,
+      "source": "staged/sensors_revision/scripts/vaod_compile_train40_v1.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_compile_train80_v1.py",
+      "sha256": "a9ecc15012da1e5fe860742cce24f5759aab833c100cb689c00a95f15a6755fa",
+      "bytes": 15011,
+      "source": "staged/sensors_revision/scripts/vaod_compile_train80_v1.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_eval_evidence_v41.py",
+      "sha256": "62d3d05190acf3928c75f6a6a3ae7d8bb57385835c5776f8f04c7976becafad4",
+      "bytes": 5366,
+      "source": "staged/sensors_revision/scripts/vaod_eval_evidence_v41.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_v3_preflight.py",
+      "sha256": "5eabecc355bf785d949ed69017e9c672365ff0a970ad35c41afdaae86da01484",
+      "bytes": 1198,
+      "source": "staged/sensors_revision/scripts/vaod_v3_preflight.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_eval_train80_pilot4_v1.sh",
+      "sha256": "42bc45aa6b84e749827862cd6f44b305727300a9ad35126bb3ffb0cd80c4d286",
+      "bytes": 1831,
+      "source": "staged/sensors_revision/scripts/vaod_eval_train80_pilot4_v1.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_v3_run.sh",
+      "sha256": "1ab5c9cfd4244c3be9028ade4b8c453c8e8530b3e11135966584642d7fe10e63",
+      "bytes": 2056,
+      "source": "staged/sensors_revision/scripts/vaod_v3_run.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_final_v3_failure_diagnosis.py",
+      "sha256": "402e10985facd93898d5961ae0c0d79dd2212236869b748fd510a23b1d104e97",
+      "bytes": 13485,
+      "source": "staged/sensors_revision/scripts/vaod_final_v3_failure_diagnosis.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_freeze_protocol_v1.py",
+      "sha256": "b90db55608b7cd26e3f25d7f4b54b4bc97f7d02b6af6c9d8103d8e83358769ce",
+      "bytes": 6852,
+      "source": "staged/sensors_revision/scripts/vaod_freeze_protocol_v1.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_freeze_v4_final.py",
+      "sha256": "f210f1d7a318a6d4816aed20c8d557a8ee391b633c2970b0492d8984ff367d64",
+      "bytes": 14396,
+      "source": "staged/sensors_revision/scripts/vaod_freeze_v4_final.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_v3_shard_tasks.py",
+      "sha256": "7899a8af8b20093c90d7e200944a270ff3afdb1e090485a4bf9d61e75b2a95c7",
+      "bytes": 2232,
+      "source": "staged/sensors_revision/scripts/vaod_v3_shard_tasks.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_longmem_freeze_audit_v1.py",
+      "sha256": "8130ebae43b86d7876cf4f1cd7b6e8c8bb47979395c23a04aafb77006887fe6b",
+      "bytes": 7490,
+      "source": "staged/sensors_revision/scripts/vaod_longmem_freeze_audit_v1.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_v4_compare.py",
+      "sha256": "74d4dd37044f79e26cf082c4562bac9086ddef8afc59b19e04d911c55eab99d5",
+      "bytes": 2943,
+      "source": "staged/sensors_revision/scripts/vaod_v4_compare.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_make_unseen_val_episodes_v1.py",
+      "sha256": "613972f918a66f0f96cee2416215eafa6f3b2759eab479a8d625167c3e6212c7",
+      "bytes": 10827,
+      "source": "staged/sensors_revision/scripts/vaod_make_unseen_val_episodes_v1.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_v4_merge_shards.py",
+      "sha256": "54b6c8d2dd59969789e19bc5736d6bac8f5d7f337641814df1a9924d92b0a51b",
+      "bytes": 2498,
+      "source": "staged/sensors_revision/scripts/vaod_v4_merge_shards.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_panonav_merge_20261019.py",
+      "sha256": "ee5187dde0ae40087528d9029693400cd1cd613e50088de76729b21a49a312b0",
+      "bytes": 2793,
+      "source": "staged/sensors_revision/scripts/vaod_panonav_merge_20261019.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_v4_run.sh",
+      "sha256": "892194b9dd6c2ae5f4229443a4a438fd2d437255c18d83f5201af89f0b9b5d03",
+      "bytes": 2061,
+      "source": "staged/sensors_revision/scripts/vaod_v4_run.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_panonav_testonly_20261019.sh",
+      "sha256": "c11e1b1405a97d2f5079ac8477eebc92f45a26bf56882333a31f6ab5dea0b6d4",
+      "bytes": 1981,
+      "source": "staged/sensors_revision/scripts/vaod_panonav_testonly_20261019.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_v4_pre100_consistency_audit_20261018.py",
+      "sha256": "8d1dabb4cbb1688a0d9e5ed525aaff67b6a90353625a90756dbdd2475a050cef",
+      "bytes": 3217,
+      "source": "staged/sensors_revision/scripts/vaod_v4_pre100_consistency_audit_20261018.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_paper_tables_figures_v1.py",
+      "sha256": "6f1fde5749aa15d95227ab53e6fa44e1f13508d842122956d01675f27ec658ca",
+      "bytes": 8414,
+      "source": "staged/sensors_revision/scripts/vaod_paper_tables_figures_v1.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_plateau_audit_v1.py",
+      "sha256": "866df8563a8bb30febf3256f6c9fbfccec4fc289d03b627799df324aeb8b09c6",
+      "bytes": 2650,
+      "source": "staged/sensors_revision/scripts/vaod_plateau_audit_v1.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_prefix_diagnosis_v3.py",
+      "sha256": "49d280f8a4679616c8e28870fc7a5b0f707e17361c74d6be853a40baab9b1ce3",
+      "bytes": 4294,
+      "source": "staged/sensors_revision/scripts/vaod_prefix_diagnosis_v3.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_v4_preflight.py",
+      "sha256": "b902600869909b71e794e5b94792c58d16cffb20685bb8e2f6be2603ca851210",
+      "bytes": 1199,
+      "source": "staged/sensors_revision/scripts/vaod_v4_preflight.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_run_frozen_test800_v1.sh",
+      "sha256": "d28a14a3791ee448e50b547231f51a314b46d887677a3ea03308964fc405f6e6",
+      "bytes": 2145,
+      "source": "staged/sensors_revision/scripts/vaod_run_frozen_test800_v1.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_v4_shard_tasks.py",
+      "sha256": "8de0f258f6662e20c369d9ac4f1c3e2d9319bc4f4500af34277badd1e8f2e0b6",
+      "bytes": 2232,
+      "source": "staged/sensors_revision/scripts/vaod_v4_shard_tasks.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_run_longbudget_val760_v2.sh",
+      "sha256": "1afebaae16175eb8892bcf3069ce718ac17dfbc4c9523881b4ea756998061735",
+      "bytes": 4245,
+      "source": "staged/sensors_revision/scripts/vaod_run_longbudget_val760_v2.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_v4_test800_chain_7_99_20261018.sh",
+      "sha256": "1276e9b216307dbe0b9045608c1724ad86d289ea7fedfd9a4a5e050603cbba78",
+      "bytes": 1071,
+      "source": "staged/sensors_revision/scripts/vaod_v4_test800_chain_7_99_20261018.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_run_longmem_val760_v1.sh",
+      "sha256": "50b1b124a570bcfe7012362292fa03ec2b645b3e4ec23357458c86e6420afafd",
+      "bytes": 2886,
+      "source": "staged/sensors_revision/scripts/vaod_run_longmem_val760_v1.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_v4_test800_seed7_99_v2_20261018.py",
+      "sha256": "d4624a8a154f8e362ba404532b7d53400f2d022333d10eceaef385842284a198",
+      "bytes": 13641,
+      "source": "staged/sensors_revision/scripts/vaod_v4_test800_seed7_99_v2_20261018.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_run_multibudget_unseen19_v2.sh",
+      "sha256": "aa41b0701159d41c3c94f018f1b7e3f03d5a3eea639c37d079b27aedeedc461b",
+      "bytes": 2477,
+      "source": "staged/sensors_revision/scripts/vaod_run_multibudget_unseen19_v2.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_v4_test800_merge_frozen.py",
+      "sha256": "a199c60f5b28f6f2921c1c5222e2b82bdde4e92c5f92728f191077a70701de6d",
+      "bytes": 5266,
+      "source": "staged/sensors_revision/scripts/vaod_v4_test800_merge_frozen.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_run_recovery_pilot4_v1.sh",
+      "sha256": "394118b6f1f9f3587e0054782afab1c1ba9592873e696907c3ed0896346f9d43",
+      "bytes": 1779,
+      "source": "staged/sensors_revision/scripts/vaod_run_recovery_pilot4_v1.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_run_train40_v1.sh",
+      "sha256": "44c2bd7acb5e223506e68cf270cb093c69fdd90b4c06db4c96b8829c6ae4e6b4",
+      "bytes": 6236,
+      "source": "staged/sensors_revision/scripts/vaod_run_train40_v1.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_run_unseen_val_v1.sh",
+      "sha256": "a731b09fd7dd28cfadba0ffeeb7873cd57d1bfc498630ae31f33259e0e5d1f2b",
+      "bytes": 3734,
+      "source": "staged/sensors_revision/scripts/vaod_run_unseen_val_v1.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_run_v2_candidates_v1.sh",
+      "sha256": "98d0451fb48496c77078f1d980e4ca78eddf34ead2b0772d022a215fd1292bfa",
+      "bytes": 2263,
+      "source": "staged/sensors_revision/scripts/vaod_run_v2_candidates_v1.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_stop_previous_classic_20261019.py",
+      "sha256": "025dc9bfb485526ebf8c3a88874742f0a64584394ffcfb1831698f4b67356fce",
+      "bytes": 1427,
+      "source": "staged/sensors_revision/scripts/vaod_stop_previous_classic_20261019.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_scene_split_and_test_audit_20261018.py",
+      "sha256": "b47c7498cc746b4a4860e4d16ddfb0192e715ad27b31732dec222131b6e1bb7c",
+      "bytes": 6430,
+      "source": "staged/sensors_revision/scripts/vaod_scene_split_and_test_audit_20261018.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_v2_compare.py",
+      "sha256": "901a30ccb348d1e1ed32346e0dd37a2fd6b96dabed0482c9460b783dd90fc4c5",
+      "bytes": 1062,
+      "source": "staged/sensors_revision/scripts/vaod_v2_compare.py"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_testonly_classics_then_panonav_20261019.sh",
+      "sha256": "8c4d57b0c88166679c0924d7bafcf8921cf1cff3c19ccf2b325ba53e36d945e4",
+      "bytes": 966,
+      "source": "staged/sensors_revision/scripts/vaod_testonly_classics_then_panonav_20261019.sh"
+    },
+    {
+      "path": "sensors_revision/scripts/vaod_v4_test800_three_seed_collect_20261018.py",
+      "sha256": "35e1dd92dab7429a61beaea52eae1f830bd14c08ec1e08a5bad5ac8113ba765b",
+      "bytes": 1574,
+      "source": "staged/sensors_revision/scripts/vaod_v4_test800_three_seed_collect_20261018.py"
+    },
+    {
+      "path": "sensors_revision/configs/vaod_cloud_pilot.yaml",
+      "sha256": "6abc7d0ace336435da9b6792515ee0fd447efec01f5061be248fd68b4fee0c3b",
+      "bytes": 766,
+      "source": "staged/sensors_revision/configs/vaod_cloud_pilot.yaml"
+    },
+    {
+      "path": "sensors_revision/external_baselines/official_core_adapters/embclip_core.py",
+      "sha256": "8f55d183d0efb1e16d07234ae04455daaf97269aa064dd12c3ab30fdab9afce6",
+      "bytes": 6402,
+      "source": "staged/sensors_revision/external_baselines/official_core_adapters/embclip_core.py"
+    },
+    {
+      "path": "sensors_revision/external_baselines/official_core_adapters/clipnav_core.py",
+      "sha256": "e16acf4d07f444ab82f6b1e366f0e6b673d1beb65e80fdc5a94622e86ef8c679",
+      "bytes": 10911,
+      "source": "staged/sensors_revision/external_baselines/official_core_adapters/clipnav_core.py"
+    },
+    {
+      "path": "VAOD_Core_Staged_20261026/README_START_HERE.md",
+      "sha256": "2eedef5bfb8944d2afaee94688e28c391c5c5c2a174933df4e2b94c3842e6bf5",
+      "bytes": 4700,
+      "source": "staged/VAOD_Core_Staged_20261026/README_START_HERE.md"
+    },
+    {
+      "path": "VAOD_Core_Staged_20261026/inspect_official_cores.py",
+      "sha256": "b3a5887cf71e38bc4337eafe441b2ce26833f660f2b74b7c0ac389bf4ad085bb",
+      "bytes": 911,
+      "source": "staged/VAOD_Core_Staged_20261026/inspect_official_cores.py"
+    },
+    {
+      "path": "VAOD_Core_Staged_20261026/run_staged_official_core.sh",
+      "sha256": "ae39f1bb76f0706a799b47bb56fca634a28cf3b4e5dc0c79bd83f32e813d185b",
+      "bytes": 1938,
+      "source": "staged/VAOD_Core_Staged_20261026/run_staged_official_core.sh"
+    },
+    {
+      "path": "VAOD_Core_Staged_20261026/setup_embclip_author_assets.sh",
+      "sha256": "eb8dc02e2e20097e808a4385cb321bb003bd34ca380837e1dfd45cfd32b1fafe",
+      "bytes": 1106,
+      "source": "staged/VAOD_Core_Staged_20261026/setup_embclip_author_assets.sh"
+    },
+    {
+      "path": "VAOD_Core_Staged_20261026/stage_audit.py",
+      "sha256": "e12f7acd78148264c4f5f31ac2e51210542d1537ec729654d00e6423996a2b14",
+      "bytes": 3491,
+      "source": "staged/VAOD_Core_Staged_20261026/stage_audit.py"
+    },
+    {
+      "path": "VAOD_Core_Staged_20261026/stage_core_test800.py",
+      "sha256": "e463dfe52fe03909cf751f32fafb7f1ddd41c04955cd90c23a6a196a3226c6f9",
+      "bytes": 4389,
+      "source": "staged/VAOD_Core_Staged_20261026/stage_core_test800.py"
+    },
+    {
+      "path": "VAOD_Core_Staged_20261026/stage_official_core_runner.py",
+      "sha256": "48cc1aa61169f92da7a1d6069f8dbf453c621917be746f89347a3d44387b3f7b",
+      "bytes": 8219,
+      "source": "staged/VAOD_Core_Staged_20261026/stage_official_core_runner.py"
+    },
+    {
+      "path": "VAOD_EmbCLIP_OfficialActor_20261026/README_START_HERE.md",
+      "sha256": "138c09eceef15a7f05371f3837fcacc07ffdf4d08d55a72840c7399dd55ee4f9",
+      "bytes": 2656,
+      "source": "staged/VAOD_EmbCLIP_OfficialActor_20261026/README_START_HERE.md"
+    },
+    {
+      "path": "VAOD_EmbCLIP_OfficialActor_20261026/embclip_core.py",
+      "sha256": "8f55d183d0efb1e16d07234ae04455daaf97269aa064dd12c3ab30fdab9afce6",
+      "bytes": 6402,
+      "source": "staged/VAOD_EmbCLIP_OfficialActor_20261026/embclip_core.py"
+    },
+    {
+      "path": "VAOD_EmbCLIP_OfficialActor_20261026/install_embclip_adapter.sh",
+      "sha256": "ffd2d2af37a9f86f7bc408e17518c682aed70b09bfa0ccaafe9d2a70f7bc6559",
+      "bytes": 464,
+      "source": "staged/VAOD_EmbCLIP_OfficialActor_20261026/install_embclip_adapter.sh"
+    },
+    {
+      "path": "VAOD_EmbCLIP_OfficialActor_20261026/preflight_author_embclip.py",
+      "sha256": "2cb565a323d7c5b37e45b337a515bea6ae1e997360d4a82ca7a55d3426ce4035",
+      "bytes": 907,
+      "source": "staged/VAOD_EmbCLIP_OfficialActor_20261026/preflight_author_embclip.py"
+    },
+    {
+      "path": "VAOD_EmbCLIP_OfficialActor_20261026/setup_embclip_rn50.sh",
+      "sha256": "48f890fe0ea7f35e18cb0b45dede79c12dc7cadcde15d832e793bc476f76a9f5",
+      "bytes": 2199,
+      "source": "staged/VAOD_EmbCLIP_OfficialActor_20261026/setup_embclip_rn50.sh"
+    },
+    {
+      "path": "VAOD_SeqCLIPNav_Core_Parallel4_20261026/install_and_preflight.py",
+      "sha256": "1f3f0f74299fd1a4b7c51dc7d571c352217f20409e9396064e1ba74b37f57256",
+      "bytes": 3405,
+      "source": "staged/VAOD_SeqCLIPNav_Core_Parallel4_20261026/install_and_preflight.py"
+    },
+    {
+      "path": "VAOD_SeqCLIPNav_Core_Parallel4_20261026/run_seq_clipnav_parallel.sh",
+      "sha256": "8f6169a7e5ac521ca61672d16abe259cd7106acad3a41cc90009e1ce68468d8f",
+      "bytes": 4677,
+      "source": "staged/VAOD_SeqCLIPNav_Core_Parallel4_20261026/run_seq_clipnav_parallel.sh"
+    },
+    {
+      "path": "VAOD_SeqCLIPNav_Core_Parallel4_20261026/PAPER_METHOD_AND_DEVIATIONS.md",
+      "sha256": "6aee432c5233496812473cbbb543734f0e4e2d092956604936e7c80acc2c906e",
+      "bytes": 2872,
+      "source": "staged/VAOD_SeqCLIPNav_Core_Parallel4_20261026/PAPER_METHOD_AND_DEVIATIONS.md"
+    },
+    {
+      "path": "VAOD_SeqCLIPNav_Core_Parallel4_20261026/clipnav_core.py",
+      "sha256": "e16acf4d07f444ab82f6b1e366f0e6b673d1beb65e80fdc5a94622e86ef8c679",
+      "bytes": 10911,
+      "source": "staged/VAOD_SeqCLIPNav_Core_Parallel4_20261026/clipnav_core.py"
+    },
+    {
+      "path": "VAOD_SeqCLIPNav_Core_Parallel4_20261026/selftest_logic.py",
+      "sha256": "089b09cd53eb7632198385519d91d77a7dfb1a09d9106944ed14040455d856f1",
+      "bytes": 2007,
+      "source": "staged/VAOD_SeqCLIPNav_Core_Parallel4_20261026/selftest_logic.py"
+    },
+    {
+      "path": "VAOD_SeqCLIPNav_Core_Parallel4_20261026/README_START_HERE.md",
+      "sha256": "f6e82059f39957a3b343b14c338f6768022ba0d1aab2140863b3c20ec089b71a",
+      "bytes": 4333,
+      "source": "staged/VAOD_SeqCLIPNav_Core_Parallel4_20261026/README_START_HERE.md"
+    },
+    {
+      "path": "cow_official_core_bridge_20261025/README_START_HERE.md",
+      "sha256": "d5d84044a509dd026cabedd80c820ea22dd043aed64c2d522a8e9130ab334931",
+      "bytes": 3814,
+      "source": "staged/cow_official_core_bridge_20261025/README_START_HERE.md"
+    },
+    {
+      "path": "cow_official_core_bridge_20261025/cow_official_audit.py",
+      "sha256": "806489cdce4e8a0552a3ec9c062fc2decba02a7010c0cf6f8c4cd14bfb25470e",
+      "bytes": 2171,
+      "source": "staged/cow_official_core_bridge_20261025/cow_official_audit.py"
+    },
+    {
+      "path": "cow_official_core_bridge_20261025/cow_official_eval.py",
+      "sha256": "7657084094cbf7ac1c26df0b16f697f59a7087883252998221d5ab8b521d4db3",
+      "bytes": 10525,
+      "source": "staged/cow_official_core_bridge_20261025/cow_official_eval.py"
+    },
+    {
+      "path": "cow_official_core_bridge_20261025/cow_official_fbe_bridge.py",
+      "sha256": "b7461460e9457dd5e52e229eb681c5a01aefdb838ea64806cc166723204e52b2",
+      "bytes": 7821,
+      "source": "staged/cow_official_core_bridge_20261025/cow_official_fbe_bridge.py"
+    },
+    {
+      "path": "cow_official_core_bridge_20261025/run_cow_original_core_20261025.sh",
+      "sha256": "6335198c2d938f97a008c85500b3ac29a01b42b126b02adbef497310c5e0249d",
+      "bytes": 1664,
+      "source": "staged/cow_official_core_bridge_20261025/run_cow_original_core_20261025.sh"
+    },
+    {
+      "path": "cow_official_core_bridge_20261025/backup_before_safe_fix_20261025T083252Z/cow_official_fbe_bridge.py",
+      "sha256": "4e1e9c47738fe7cea9e66d0add0cd7dbd177078267892ad8a40e819ce984da61",
+      "bytes": 7855,
+      "source": "staged/cow_official_core_bridge_20261025/backup_before_safe_fix_20261025T083252Z/cow_official_fbe_bridge.py"
+    },
+    {
+      "path": "cow_official_core_bridge_20261025/backup_before_safe_fix_20261025T083252Z/cow_official_eval.py",
+      "sha256": "b429dde99b8747ce96f12b731bc53591eb81797b3d07d668ff84d0e439b0cc62",
+      "bytes": 9806,
+      "source": "staged/cow_official_core_bridge_20261025/backup_before_safe_fix_20261025T083252Z/cow_official_eval.py"
+    },
+    {
+      "path": "VAOD_OOD400_CorePort_20261026/README_A_ONLY_重要.md",
+      "sha256": "5cea20a1ebd531156f303a5ed7fd5cabf65199e9fc146afdec6fd2d2bfe56963",
+      "bytes": 7377,
+      "source": "staged/VAOD_OOD400_CorePort_20261026/README_A_ONLY_重要.md"
+    },
+    {
+      "path": "VAOD_OOD400_CorePort_20261026/README_START_HERE_CN.md",
+      "sha256": "34d9490fa5c158868f1b612dc57dd6c7c122ab70ef13b2ee6ae3f49b9ba18a66",
+      "bytes": 8602,
+      "source": "staged/VAOD_OOD400_CorePort_20261026/README_START_HERE_CN.md"
+    },
+    {
+      "path": "VAOD_OOD400_CorePort_20261026/_make_runner.py",
+      "sha256": "e8ebe49938147291d01259e276ecc4ab163e1c2305919cfaf4cc7d624c624dfb",
+      "bytes": 4917,
+      "source": "staged/VAOD_OOD400_CorePort_20261026/_make_runner.py"
+    },
+    {
+      "path": "VAOD_OOD400_CorePort_20261026/clipnav_ood_bridge.py",
+      "sha256": "00f3c7a0f010939fa864bf4304b6ad6e71bf1051a173cc8826cc0bdbc51bb40d",
+      "bytes": 1081,
+      "source": "staged/VAOD_OOD400_CorePort_20261026/clipnav_ood_bridge.py"
+    },
+    {
+      "path": "VAOD_OOD400_CorePort_20261026/compute_ithor_pmean.py",
+      "sha256": "2886438a6187763f8365ab88468c17d90f2bd3e92fef7aac2962dc37823afd18",
+      "bytes": 1994,
+      "source": "staged/VAOD_OOD400_CorePort_20261026/compute_ithor_pmean.py"
+    },
+    {
+      "path": "VAOD_OOD400_CorePort_20261026/cow_ood_bridge.py",
+      "sha256": "de3b8c45f34255ae84266e0b7a7aef88e6f57894c197dd4235e0e7d630cab42f",
+      "bytes": 2302,
+      "source": "staged/VAOD_OOD400_CorePort_20261026/cow_ood_bridge.py"
+    },
+    {
+      "path": "VAOD_OOD400_CorePort_20261026/embclip_ood_bridge.py",
+      "sha256": "7b5ae23788a1412f9fdb178d2a5e8d17431941ff7f364ee5b3d848724925589e",
+      "bytes": 1077,
+      "source": "staged/VAOD_OOD400_CorePort_20261026/embclip_ood_bridge.py"
+    },
+    {
+      "path": "VAOD_OOD400_CorePort_20261026/fill_ithor_table_exact_pmean.py",
+      "sha256": "686f30018471b6fdc84676f83611cae6a0dfcbbc103fd797b11c16478fb4ef39",
+      "bytes": 2866,
+      "source": "staged/VAOD_OOD400_CorePort_20261026/fill_ithor_table_exact_pmean.py"
+    },
+    {
+      "path": "VAOD_OOD400_CorePort_20261026/make_ood_latex_rows.py",
+      "sha256": "d9af6e0e4f955fb0a32f6791699c12d09a8db63e13760e30a10e558a89b8ea50",
+      "bytes": 1367,
+      "source": "staged/VAOD_OOD400_CorePort_20261026/make_ood_latex_rows.py"
+    },
+    {
+      "path": "VAOD_OOD400_CorePort_20261026/ood3_core_audit.py",
+      "sha256": "0eade681401f592dc742cbb9b7e2b91a85f9fdd0ba6711df253efd3d3aa2c15d",
+      "bytes": 4102,
+      "source": "staged/VAOD_OOD400_CorePort_20261026/ood3_core_audit.py"
+    },
+    {
+      "path": "VAOD_OOD400_CorePort_20261026/ood3_core_contract.py",
+      "sha256": "263ac0c932b203f74b49e3ce8448e1cdb0c167a56ea9459e9af28ed49b0a623a",
+      "bytes": 3528,
+      "source": "staged/VAOD_OOD400_CorePort_20261026/ood3_core_contract.py"
+    },
+    {
+      "path": "VAOD_OOD400_CorePort_20261026/ood3_core_merge.py",
+      "sha256": "fb8a73e049bf5936dfce9751600570df9828014de9bacae15efa5357404b5dd3",
+      "bytes": 2229,
+      "source": "staged/VAOD_OOD400_CorePort_20261026/ood3_core_merge.py"
+    },
+    {
+      "path": "VAOD_OOD400_CorePort_20261026/ood3_core_prepare.py",
+      "sha256": "d7214f8f7ccd9f0475af65e0c7021e74f6481ba2c5712ac1a344ad6fb284b6b7",
+      "bytes": 6004,
+      "source": "staged/VAOD_OOD400_CorePort_20261026/ood3_core_prepare.py"
+    },
+    {
+      "path": "VAOD_OOD400_CorePort_20261026/ood3_core_run.py",
+      "sha256": "5cde790a679749ffc6ac8221e24a6e343050432f3a9a1ce7c25f869993dac95c",
+      "bytes": 15939,
+      "source": "staged/VAOD_OOD400_CorePort_20261026/ood3_core_run.py"
+    },
+    {
+      "path": "VAOD_OOD400_CorePort_20261026/ood3_input_A_only.py",
+      "sha256": "e4e876c6a39b9d903de31bfc265da79d6fba6d4e2c431d14c7fd7068d279f1b2",
+      "bytes": 3080,
+      "source": "staged/VAOD_OOD400_CorePort_20261026/ood3_input_A_only.py"
+    },
+    {
+      "path": "VAOD_OOD400_CorePort_20261026/run_core_ood400.sh",
+      "sha256": "6048ac695e81ae46907aedb7efc2b1a61ec758f060030b8979e53e74773e9c3f",
+      "bytes": 6859,
+      "source": "staged/VAOD_OOD400_CorePort_20261026/run_core_ood400.sh"
+    },
+    {
+      "path": "VAOD_CoW_OOD400_Parallel4_Recovery_20261026/cow_ood_parallel4_manager.py",
+      "sha256": "6351cdd7701d60e39028a23576fd8abe5a7f6ba94e000aff374193d21ddf83a3",
+      "bytes": 19945,
+      "source": "staged/VAOD_CoW_OOD400_Parallel4_Recovery_20261026/cow_ood_parallel4_manager.py"
+    },
+    {
+      "path": "VAOD_CoW_OOD400_Parallel4_Recovery_20261026/cow_ood_parallel4_worker.py",
+      "sha256": "e873c22518c1e552012618952cbdc95c0040983f7670e5099bf742e24ff1043a",
+      "bytes": 1994,
+      "source": "staged/VAOD_CoW_OOD400_Parallel4_Recovery_20261026/cow_ood_parallel4_worker.py"
+    },
+    {
+      "path": "VAOD_CoW_OOD400_Parallel4_Recovery_20261026/README_CN.md",
+      "sha256": "e85ba7fa705c2fc861a806b7bc0d518692c45a782c85ff2e7a2c6195a902183f",
+      "bytes": 5326,
+      "source": "staged/VAOD_CoW_OOD400_Parallel4_Recovery_20261026/README_CN.md"
+    },
+    {
+      "path": "VAOD_B_to_A_Exact_OOD400_20261026/README_CN.md",
+      "sha256": "54823aa2331f59e8ff263d8bc11c9f80c9fe6ec5f55ef5d19c084a8902c299ef",
+      "bytes": 4431,
+      "source": "staged/VAOD_B_to_A_Exact_OOD400_20261026/README_CN.md"
+    },
+    {
+      "path": "VAOD_B_to_A_Exact_OOD400_20261026/a_check_or_create_cow_ithor_audit.py",
+      "sha256": "f13a15c17df23f5493e6e9153e9266bdc341d17b5503a27ed94ceb8a15c0451e",
+      "bytes": 5488,
+      "source": "staged/VAOD_B_to_A_Exact_OOD400_20261026/a_check_or_create_cow_ithor_audit.py"
+    },
+    {
+      "path": "VAOD_B_to_A_Exact_OOD400_20261026/a_finish_three.sh",
+      "sha256": "8ac76283b6647258496f1f0f573fb1f8b2373e23a94ff714c2fc12dfb83d19c8",
+      "bytes": 1357,
+      "source": "staged/VAOD_B_to_A_Exact_OOD400_20261026/a_finish_three.sh"
+    },
+    {
+      "path": "VAOD_B_to_A_Exact_OOD400_20261026/a_install.sh",
+      "sha256": "1ab4de47c4486cfeaab162ca2bafbb541efab633c178f3b72596b1af28f9a390",
+      "bytes": 1100,
+      "source": "staged/VAOD_B_to_A_Exact_OOD400_20261026/a_install.sh"
+    },
+    {
+      "path": "VAOD_B_to_A_Exact_OOD400_20261026/b_export.sh",
+      "sha256": "f668101162347b93c286c975fabf93839fec9bef663acd4e1c256a9059e0b7dd",
+      "bytes": 2006,
+      "source": "staged/VAOD_B_to_A_Exact_OOD400_20261026/b_export.sh"
+    },
+    {
+      "path": "VAOD_B_to_A_Exact_OOD400_20261026/ood3_export_frozen_input_from_B_20261026.py",
+      "sha256": "7b15ae869fa4fb424793ac5f7774c0b4a5b1ab4fe49aca79f2a85c64c39eb3a7",
+      "bytes": 3169,
+      "source": "staged/VAOD_B_to_A_Exact_OOD400_20261026/ood3_export_frozen_input_from_B_20261026.py"
+    },
+    {
+      "path": "VAOD_B_to_A_Exact_OOD400_20261026/ood3_import_frozen_input_on_A_20261026.py",
+      "sha256": "d0d5110cd07bee69057cb061770d015b60dcaeb5000b57a8ec49f53fe8ca788f",
+      "bytes": 3622,
+      "source": "staged/VAOD_B_to_A_Exact_OOD400_20261026/ood3_import_frozen_input_on_A_20261026.py"
+    },
+    {
+      "path": "docs/REPRODUCIBILITY.md",
+      "sha256": "d93d0f499d2dc98b30a13fd478865e9b048885b3ec41402b5cdf0c8c0d151567",
+      "bytes": 2658,
+      "source": "staged/docs/REPRODUCIBILITY.md"
+    },
+    {
+      "path": "docs/RELEASE_STEPS_CN.md",
+      "sha256": "3b24bfa48861b73d37e318d9268d2a67b13d8919ef494b7162304fa598af2859",
+      "bytes": 2146,
+      "source": "staged/docs/RELEASE_STEPS_CN.md"
+    },
+    {
+      "path": "results/ithor/main/seed_42/summary.json",
+      "sha256": "8368d6ddc3e493fe535cee600bc2b097c90f12d59fd759c9677949e310d474be",
+      "bytes": 10532,
+      "source": "work/sensors_revision/outputs/runs_test/v4_relative_coverage_test800_s42_w2_20261018/summary.json"
+    },
+    {
+      "path": "results/ithor/main/seed_42/manifest.json",
+      "sha256": "588f5f0b6356ac47747bc049f58f3b771dddee049fe0218d75e8cddc32e9abde",
+      "bytes": 48284,
+      "source": "work/sensors_revision/outputs/runs_test/v4_relative_coverage_test800_s42_w2_20261018/manifest.json"
+    },
+    {
+      "path": "results/training/seed_42/loss_curve.csv",
+      "sha256": "719eb5a58bc9032729b6d6abfa5698c4aa3f5c0e0965c139fc9fc1634f23f543",
+      "bytes": 1827,
+      "source": "work/sensors_revision/outputs/models/train80_pref_only_s42_v1/loss_curve.csv"
+    },
+    {
+      "path": "results/training/seed_42/train_manifest.json",
+      "sha256": "f3e83c37894e0a253b52500be4ca9bf0a95436acf077cbd16f335b0eacda1ca1",
+      "bytes": 3489,
+      "source": "work/sensors_revision/outputs/models/train80_pref_only_s42_v1/train_manifest.json"
+    },
+    {
+      "path": "results/ithor/main/seed_7/summary.json",
+      "sha256": "06d6c3eba4fee661858b3b60efbf1b52bedae8766ceca7d84055710ed61239dd",
+      "bytes": 9835,
+      "source": "work/sensors_revision/outputs/runs_test/v4_relative_coverage_test800_s7_w2_20261018/summary.json"
+    },
+    {
+      "path": "results/ithor/main/seed_7/manifest.json",
+      "sha256": "7f6255797ab0faeeeca368ab6cc314da911299fdb312567b55ca9d24c53f4b1e",
+      "bytes": 48284,
+      "source": "work/sensors_revision/outputs/runs_test/v4_relative_coverage_test800_s7_w2_20261018/manifest.json"
+    },
+    {
+      "path": "results/ithor/main/seed_7/seed_manifest.json",
+      "sha256": "cab593d640e98a6c896947656a7bc90c25f05600f1d0b8cebdda28f1771bb1b1",
+      "bytes": 1074,
+      "source": "work/sensors_revision/outputs/runs_test/v4_relative_coverage_test800_s7_w2_20261018/seed_manifest.json"
+    },
+    {
+      "path": "results/training/seed_7/loss_curve.csv",
+      "sha256": "793f356a59e277fb9f1364b3381c7885be9828f8e6ff0f2b6b79116e8523cbd5",
+      "bytes": 1833,
+      "source": "work/sensors_revision/outputs/models/train80_pref_only_s7_stability_v1/loss_curve.csv"
+    },
+    {
+      "path": "results/training/seed_7/train_manifest.json",
+      "sha256": "627fae23ef97f4a393369b822f84eef6f0409bea322c34c82cacca5349cba2f9",
+      "bytes": 3514,
+      "source": "work/sensors_revision/outputs/models/train80_pref_only_s7_stability_v1/train_manifest.json"
+    },
+    {
+      "path": "results/ithor/main/seed_99/summary.json",
+      "sha256": "d9fc3fe6c431f994132fa66d5c3bdc320ab8504a8c1c4a8804c9145d6dd09a10",
+      "bytes": 9813,
+      "source": "work/sensors_revision/outputs/runs_test/v4_relative_coverage_test800_s99_w2_20261018/summary.json"
+    },
+    {
+      "path": "results/ithor/main/seed_99/manifest.json",
+      "sha256": "ff1741db6766a30f23f81b4c981013fc998ff9eb5018bdac57047b01ed5fbfd4",
+      "bytes": 48284,
+      "source": "work/sensors_revision/outputs/runs_test/v4_relative_coverage_test800_s99_w2_20261018/manifest.json"
+    },
+    {
+      "path": "results/ithor/main/seed_99/seed_manifest.json",
+      "sha256": "8e91c5cca3ee24ec571dbc732bb01213b39331eb802701969f8114e7a0bb8023",
+      "bytes": 1078,
+      "source": "work/sensors_revision/outputs/runs_test/v4_relative_coverage_test800_s99_w2_20261018/seed_manifest.json"
+    },
+    {
+      "path": "results/training/seed_99/loss_curve.csv",
+      "sha256": "080ae22255cebd2249d438f9c5a546dbe378e8c4978044aead06baa883830a4c",
+      "bytes": 1824,
+      "source": "work/sensors_revision/outputs/models/train80_pref_only_s99_stability_v1/loss_curve.csv"
+    },
+    {
+      "path": "results/training/seed_99/train_manifest.json",
+      "sha256": "4f295967e268465f75c71da98dade992e9ed8e9966619d1d7edb5af05b518535",
+      "bytes": 3519,
+      "source": "work/sensors_revision/outputs/models/train80_pref_only_s99_stability_v1/train_manifest.json"
+    },
+    {
+      "path": "results/ithor/ablations/full.json",
+      "sha256": "d86554a06944b0ad961cb8c61c940d97aca00e7990e68abc9e98682274366bc7",
+      "bytes": 1777,
+      "source": "work/sensors_revision/outputs/runs_val/v4_relative_coverage_full_s42_w2_20261018/summary.json"
+    },
+    {
+      "path": "results/ithor/ablations/A1_no_coverage.json",
+      "sha256": "82613889e1158acf255dac4d9bdf31b8c312686be3ddf9d1a0605fcc5bd7f8ad",
+      "bytes": 1894,
+      "source": "work/sensors_revision/outputs/runs_ablation/A1_no_coverage_val760_s42_w2_20261018/summary.json"
+    },
+    {
+      "path": "results/ithor/ablations/A2_no_rgb_longmem.json",
+      "sha256": "c710b382c80c899917ff7462131827f788107db6f42a755f599334cb567758d7",
+      "bytes": 1882,
+      "source": "work/sensors_revision/outputs/runs_ablation/A2_no_rgb_longmem_val760_s42_w2_20261018/summary.json"
+    },
+    {
+      "path": "results/ithor/ablations/A3_no_feasibility.json",
+      "sha256": "817e817c2494994755ff60090c2a1e23f3be70db3b0c87c420b111896888fd7f",
+      "bytes": 1879,
+      "source": "work/sensors_revision/outputs/runs_ablation/A3_no_feasibility_val760_s42_w2_20261018/summary.json"
+    },
+    {
+      "path": "results/ithor/ablations/A5_rule_only_internal_A6.json",
+      "sha256": "a04525bfa6b695feee1f943b85fd7990408088c23dbd8f08c85e76ea89275ef7",
+      "bytes": 1904,
+      "source": "work/sensors_revision/outputs/runs_ablation/A6_rule_only_val760_s42_w2_20261018/summary.json"
+    },
+    {
+      "path": "results/ithor/baselines/random_feedback.json",
+      "sha256": "906035552b25eb08530e24a68d985f45321c4433251a2499fe2a5fde65be1551",
+      "bytes": 1646,
+      "source": "work/sensors_revision/outputs/runs_baselines/classics/random_feedback_test800_w2_20261019/summary.json"
+    },
+    {
+      "path": "results/ithor/baselines/scan_advance.json",
+      "sha256": "099a52fe75ee1c23da020697548ca1463685e6f59dfaa2ae5de08681a75848ef",
+      "bytes": 1638,
+      "source": "work/sensors_revision/outputs/runs_baselines/classics/scan_advance_test800_w2_20261019/summary.json"
+    },
+    {
+      "path": "results/ithor/baselines/panonav.json",
+      "sha256": "8bbee928e0a9f28d3beb0ea9a2106115f02baa4fa95893147e57ff87eb8a4b96",
+      "bytes": 1666,
+      "source": "work/sensors_revision/outputs/runs_baselines/panonav_inspired_clip4_test800_w2_20261019/summary.json"
+    },
+    {
+      "path": "results/procthor_ood400/embclip_ported.json",
+      "sha256": "11c013d168e6c7a0406941186e6f37c0b0a0985022a549494987313afb7bbc98",
+      "bytes": 4676,
+      "source": "work/sensors_revision/outputs/procthor_ood/ood_40houses_400tasks_20261019/runs/embclip_ported/summary.json"
+    },
+    {
+      "path": "results/procthor_ood400/clipnav_ported.json",
+      "sha256": "3123d27386ff601875e3d58e94ce59673a8b91f7789507271b94dccd08ad9576",
+      "bytes": 3955,
+      "source": "work/sensors_revision/outputs/procthor_ood/ood_40houses_400tasks_20261019/runs/clipnav_ported/summary.json"
+    },
+    {
+      "path": "results/procthor_ood400/cow_fbe_ported.json",
+      "sha256": "f7dfda717b3e4f94dba618d90f9a4592bbed4bf3e4d55491a865e583d7dce27d",
+      "bytes": 5231,
+      "source": "work/sensors_revision/outputs/procthor_ood/ood_40houses_400tasks_20261019/runs/cow_fbe_ported/summary.json"
+    },
+    {
+      "path": "data/procthor_ood400/episodes.jsonl",
+      "sha256": "aba0627759611e4d260883beecc458af5e1a3eb773a6827babd46a338faaa2ec",
+      "bytes": 128910,
+      "source": "work/sensors_revision/outputs/procthor_ood/ood_40houses_400tasks_20261019/episodes.jsonl"
+    },
+    {
+      "path": "data/episodes/test_episodes.jsonl",
+      "sha256": "e1b29d29d2bd67c68168693c19f8475980e6b9af47b6f237bc0e37dced1ee45a",
+      "bytes": 312101,
+      "source": "work/data/episodes/test_episodes.jsonl"
+    },
+    {
+      "path": "data/episodes/train_episodes.jsonl",
+      "sha256": "adec7f6755164a133f66e9c5effcbe29b5d8f48550500e3f853266299dec0ed2",
+      "bytes": 2501607,
+      "source": "work/data/episodes/train_episodes.jsonl"
+    },
+    {
+      "path": "data/episodes/val_episodes.jsonl",
+      "sha256": "55380ce8b302d6a02a759b6ebbc802e32f4cb35877c894e5a41ba285afc8b170",
+      "bytes": 311109,
+      "source": "work/data/episodes/val_episodes.jsonl"
+    },
+    {
+      "path": "data/splits/scene_split.json",
+      "sha256": "369eba3406ca3554c587123ed650f3c8617096f77712648f26cf48eba98e3509",
+      "bytes": 13122,
+      "source": "work/data/splits/scene_split.json"
+    },
+    {
+      "path": "results/procthor_ood400/audit/FINAL_AUDIT.txt",
+      "sha256": "6562eb2755befe2fda7e7529cbc91267d318cee199cb613f9725c94cd410dfcb",
+      "bytes": 379,
+      "source": "staged/VAOD_OOD400_FINAL_RECORD_20261026/FINAL_AUDIT.txt"
+    },
+    {
+      "path": "results/procthor_ood400/audit/PROCTHOR_LATEX_ROWS.txt",
+      "sha256": "f1000da84d0dbfa929d06a4650bc1e6bf8d6f84c6a036601b75b43fe350f9578",
+      "bytes": 492,
+      "source": "staged/VAOD_OOD400_FINAL_RECORD_20261026/PROCTHOR_LATEX_ROWS.txt"
+    },
+    {
+      "path": "results/procthor_ood400/audit/ITHOR_TEST800_PMEAN.txt",
+      "sha256": "69f6316a99eb9835ae368434e8bd0773063683ddcf5cda1ce46a3f4995f58903",
+      "bytes": 498,
+      "source": "staged/VAOD_OOD400_FINAL_RECORD_20261026/ITHOR_TEST800_PMEAN.txt"
+    },
+    {
+      "path": "results/procthor_ood400/audit/RESULTS_SHA256SUMS.txt",
+      "sha256": "e0a86da7e1682e23db148d3448bf0632939e0ebb26fa35507699e9c6ef15f11e",
+      "bytes": 654,
+      "source": "staged/VAOD_OOD400_FINAL_RECORD_20261026/RESULTS_SHA256SUMS.txt"
+    },
+    {
+      "path": "figures/plot_fig3_fig4_original.py",
+      "sha256": "fb534e1a226fd8b622efb88bb01070e4ace4c1809a2d1594708e3dace2ed6be5",
+      "bytes": 10149,
+      "source": "work/vaod_make_paper_figures_largefont.py"
+    },
+    {
+      "path": "figures/inputs/fig4_metrics.json",
+      "sha256": "3fcb0df222f6d5b3858fa33c7f27c9e52855b51a2c890b8f82672ffe83a9cad3",
+      "bytes": 2042,
+      "source": "work/sensors_revision/outputs/paper_figures_20261020/fig4_metrics.json"
+    },
+    {
+      "path": "figures/inputs/figures_data_audit.json",
+      "sha256": "32c868a5e4106fd6ebb0ccd001466559ba0a519151954f029b74d5ca8567a4ba",
+      "bytes": 233,
+      "source": "work/sensors_revision/outputs/paper_figures_20261020/figures_data_audit.json"
+    },
+    {
+      "path": "figures/outputs/fig3_original.pdf",
+      "sha256": "30d181f7496276a79a44eed08ffe251acf340b0712c9e8b93160952f59012b68",
+      "bytes": 15742,
+      "source": "work/sensors_revision/outputs/paper_figures_20261020/figures/fig3_training_loss_and_test_success.pdf"
+    },
+    {
+      "path": "figures/outputs/fig4_original.pdf",
+      "sha256": "7397953849039f60525b26ad31c800f853a4fff601f796b26edc4f68040b3634",
+      "bytes": 14240,
+      "source": "work/sensors_revision/outputs/paper_figures_20261020/figures/fig4_room_success_s100_s200_s300.pdf"
+    }
+  ],
+  "review_items": [
+    "REVIEW original OOD method vaod: verify actual source directory and table result",
+    "REVIEW original OOD method random_feedback: verify actual source directory and table result",
+    "REVIEW original OOD method scan_advance: verify actual source directory and table result",
+    "REVIEW original OOD method panonav_inspired: verify actual source directory and table result",
+    "REVIEW missing ProcTHOR method summary vaod, do not invent values",
+    "REVIEW missing ProcTHOR method summary random_feedback, do not invent values",
+    "REVIEW missing ProcTHOR method summary scan_advance, do not invent values",
+    "REVIEW missing ProcTHOR method summary panonav_inspired, do not invent values"
+  ],
+  "note": "No training/evaluation was run. No network or git operations were performed."
+}

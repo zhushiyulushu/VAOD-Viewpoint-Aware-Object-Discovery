@@ -1,0 +1,41 @@
+{
+  "seeds": [
+    42,
+    7,
+    99
+  ],
+  "budget": [
+    30,
+    50,
+    100,
+    200,
+    300
+  ],
+  "files": {
+    "results/training/seed_42/loss_curve.csv": "719eb5a58bc9032729b6d6abfa5698c4aa3f5c0e0965c139fc9fc1634f23f543",
+    "results/ithor/main/seed_42/summary.json": "8368d6ddc3e493fe535cee600bc2b097c90f12d59fd759c9677949e310d474be",
+    "results/training/seed_7/loss_curve.csv": "793f356a59e277fb9f1364b3381c7885be9828f8e6ff0f2b6b79116e8523cbd5",
+    "results/ithor/main/seed_7/summary.json": "06d6c3eba4fee661858b3b60efbf1b52bedae8766ceca7d84055710ed61239dd",
+    "results/training/seed_99/loss_curve.csv": "080ae22255cebd2249d438f9c5a546dbe378e8c4978044aead06baa883830a4c",
+    "results/ithor/main/seed_99/summary.json": "d9fc3fe6c431f994132fa66d5c3bdc320ab8504a8c1c4a8804c9145d6dd09a10"
+  },
+  "curve_columns": {
+    "42": "loss",
+    "7": "loss",
+    "99": "loss"
+  },
+  "means_percent": [
+    41.791666666666664,
+    52.208333333333336,
+    64.58333333333334,
+    74.41666666666667,
+    79.16666666666667
+  ],
+  "sample_sd_pp": [
+    1.3712068893253613,
+    3.1457643480294792,
+    3.505204463841347,
+    2.062815632414427,
+    2.0703763748008073
+  ]
+}

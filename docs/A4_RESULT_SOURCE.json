@@ -1,0 +1,11 @@
+{
+  "method": "A4_no_action_feedback",
+  "source_path": "/root/autodl-tmp/VAOD1/work/sensors_revision/outputs/runs_ablation/A4_no_action_feedback_val760_s42_w2_20261019/summary.json",
+  "source_sha256": "d9c6613f97efe6e039d2777a48289c4c87ec17d025f984662963ec04d0841c2a",
+  "source_results": {
+    "num_episodes": 760,
+    "S@50": 0.4842105263157895,
+    "S@100": 0.5907894736842105,
+    "S@300": 0.7473684210526316
+  }
+}

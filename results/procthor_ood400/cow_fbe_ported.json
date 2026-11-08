@@ -1,0 +1,100 @@
+{
+  "num_episodes": 400,
+  "successes": 103,
+  "total_executed_actions": 77664,
+  "failed_action_rate": 0.017112175525339925,
+  "S@30": 0.23,
+  "successes_at_30": 92,
+  "PMean@30": 25.2325,
+  "mean_discovery_step_success_only_at_30": 5.923913043478261,
+  "S@50": 0.24,
+  "successes_at_50": 96,
+  "PMean@50": 40.5025,
+  "mean_discovery_step_success_only_at_50": 7.260416666666667,
+  "S@100": 0.2525,
+  "successes_at_100": 101,
+  "PMean@100": 78.05,
+  "mean_discovery_step_success_only_at_100": 10.108910891089108,
+  "S@200": 0.2575,
+  "successes_at_200": 103,
+  "PMean@200": 152.4325,
+  "mean_discovery_step_success_only_at_200": 12.388349514563107,
+  "S@300": 0.2575,
+  "successes_at_300": 103,
+  "PMean@300": 226.6825,
+  "mean_discovery_step_success_only_at_300": 12.388349514563107,
+  "per_room": {
+    "Bathroom": {
+      "num_episodes": 90,
+      "S@30": 0.1,
+      "S@50": 0.1,
+      "S@100": 0.1,
+      "S@200": 0.1111111111111111,
+      "S@300": 0.1111111111111111
+    },
+    "Bedroom": {
+      "num_episodes": 100,
+      "S@30": 0.25,
+      "S@50": 0.26,
+      "S@100": 0.31,
+      "S@200": 0.31,
+      "S@300": 0.31
+    },
+    "Kitchen": {
+      "num_episodes": 110,
+      "S@30": 0.2545454545454545,
+      "S@50": 0.2727272727272727,
+      "S@100": 0.2727272727272727,
+      "S@200": 0.2818181818181818,
+      "S@300": 0.2818181818181818
+    },
+    "LivingRoom": {
+      "num_episodes": 100,
+      "S@30": 0.3,
+      "S@50": 0.31,
+      "S@100": 0.31,
+      "S@200": 0.31,
+      "S@300": 0.31
+    }
+  },
+  "status": "COMPLETE",
+  "method": "cow_fbe_ported",
+  "num_houses": 40,
+  "workers": 2,
+  "split": "procthor_single_room_ood_test",
+  "master_task_sha256": "aba0627759611e4d260883beecc458af5e1a3eb773a6827babd46a338faaa2ec",
+  "source_dataset_sha256": "9a9fa6f134e76fe87f3fd92c00883651cf9fadf4e9ad4072d6d73be229f001dc",
+  "type": "EXTERNAL_POLICY_ADAPTER_NOT_AUTOMATICALLY_OFFICIAL",
+  "adapter_fingerprint": {
+    "method": "cow_fbe_ported",
+    "adapter_py": "/root/autodl-tmp/VAOD1/work/VAOD_OOD400_CorePort_20261026/cow_ood_bridge.py",
+    "adapter_sha256": "de3b8c45f34255ae84266e0b7a7aef88e6f57894c197dd4235e0e7d630cab42f",
+    "model_files": {
+      "/root/autodl-tmp/VAOD1/work/cow_official_core_bridge_20261025/cow_official_fbe_bridge.py": "b7461460e9457dd5e52e229eb681c5a01aefdb838ea64806cc166723204e52b2",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_baselines/cow/hparams/robo.json": "988df5d88d27f0bab8e5ed97d76e7f1d83a66cfcde93747a6a6568d430377ab6",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_baselines/cow/src/models/agent_fbe.py": "1c5d83ef888fca40b434273f4ad8093ee378cd942f60dad1b769292c3388dcf7",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_baselines/cow/src/models/exploration/frontier_based_exploration.py": "17580cecf66a6420996a6ce6369a58f9627831d4f6912f5104a9e00e303f92da",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_baselines/cow/src/simulation/constants.py": "b0b890b95f9d2e495ed4c57351ea3eafbf56fb98753efda9cc4ddd0c545641a1",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_weights/CoW_OWLViT/.cache/huggingface/trees/cbc355fb364588351c5d51c7f74465e8e7ec6f72.json": "45d68921341db002378de0f66bcf5cbbb460a44ee6822434838937beca530e58",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_weights/CoW_OWLViT/config.json": "b5934e0d2933194b8a85f93674e577feaa1a1ba2dc1d143b2d5e5305ff7a9d7c",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_weights/CoW_OWLViT/merges.txt": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_weights/CoW_OWLViT/preprocessor_config.json": "2010d320cd2c68a8bb1de69aaa8f89daf173ef17cc22a30e4baf44b2f0e9bb6e",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_weights/CoW_OWLViT/pytorch_model.bin": "02437334ba11db56a312a6c3f0f351f610a1075751bfe36b689636a826d5b531",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_weights/CoW_OWLViT/special_tokens_map.json": "f118ab3a983206e4f32583448de6bd6aae4ee21869135cef1f5848a753cdaab6",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_weights/CoW_OWLViT/tokenizer_config.json": "da35aceebeda2adf44094a5867940b09379323b9390fa9197b57044e106bfb6e",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/external_weights/CoW_OWLViT/vocab.json": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349",
+      "/root/autodl-tmp/VAOD1/work/sensors_revision/outputs/runs_baselines/cow_official_fbe_rgbd_20261025/test800/audited_test800_summary.json": "8b5df27583acf130e230b2a967292b0d3a0587ac7ebb0a18d63d59e22fdba571"
+    },
+    "origin_test800_run": "/root/autodl-tmp/VAOD1/work/sensors_revision/outputs/runs_baselines/cow_official_fbe_rgbd_20261025/test800/audited_test800_summary.json",
+    "allowed_policy_inputs": [
+      "rgb",
+      "depth",
+      "goal",
+      "action_feedback"
+    ],
+    "experiment_protocol": "OOD400_20261026_LAST_VALID_RGB_HOLD",
+    "spec_sha256": "7a21c76f71898bfc8842e4d50d76b9961ffa8690e8f731656fa9be4f23378b09"
+  },
+  "technical_rgb_policy": "SAME_ALL_METHODS_2_NONPOLICY_PASS_THEN_LAST_VALID_RGB_HOLD_NO_CLEAR_CREDIT",
+  "privileged_simulator_metadata_to_policy": false
+}

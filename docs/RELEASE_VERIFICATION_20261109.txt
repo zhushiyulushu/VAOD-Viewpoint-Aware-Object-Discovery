@@ -1,0 +1,35 @@
+PASS README_exists
+PASS VAOD_CODE_vaod_coverage_policy_v4.py
+PASS VAOD_CODE_evaluate_live_rgb_longmem_v4_test_frozen.py
+PASS VAOD_CODE_train_clear_view_preference_v40.py
+PASS VAOD_CODE_train_feasibility_train80_v1.py
+PASS iTHOR_seed_42
+PASS iTHOR_seed_42_budgets_monotone
+PASS training_loss_seed_42
+PASS iTHOR_seed_7
+PASS iTHOR_seed_7_budgets_monotone
+PASS training_loss_seed_7
+PASS iTHOR_seed_99
+PASS iTHOR_seed_99_budgets_monotone
+PASS training_loss_seed_99
+PASS iTHOR_three_seed_79.17_pm_2.07
+PASS A4_val760_S@300_74.74
+PASS ProcTHOR_frozen_task_digest
+PASS ProcTHOR_400_vaod
+PASS ProcTHOR_400_random_feedback
+PASS ProcTHOR_400_scan_advance
+PASS ProcTHOR_400_panonav_inspired
+PASS ProcTHOR_400_embclip_ported
+PASS ProcTHOR_400_clipnav_ported
+PASS ProcTHOR_400_cow_fbe_ported
+PASS Fig3_fig3_final_loss_lines_success_bars_28pt.pdf
+PASS Fig3_fig3_final_loss_lines_success_bars_28pt.png
+PASS Fig3_fig3_final_data_provenance.json
+PASS Fig3_provenance_results/training/seed_42/loss_curve.csv
+PASS Fig3_provenance_results/ithor/main/seed_42/summary.json
+PASS Fig3_provenance_results/training/seed_7/loss_curve.csv
+PASS Fig3_provenance_results/ithor/main/seed_7/summary.json
+PASS Fig3_provenance_results/training/seed_99/loss_curve.csv
+PASS Fig3_provenance_results/ithor/main/seed_99/summary.json
+GITHUB_ARTIFACT_DATA_CHECK_PASS
+NOTE: This does not verify redistribution permissions or complete install/runtime reproducibility.

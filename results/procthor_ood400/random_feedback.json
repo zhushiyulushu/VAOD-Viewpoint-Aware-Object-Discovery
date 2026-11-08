@@ -1,0 +1,70 @@
+{
+  "num_episodes": 400,
+  "successes": 201,
+  "total_executed_actions": 76468,
+  "failed_action_rate": 0.11678087566040697,
+  "S@30": 0.1925,
+  "successes_at_30": 77,
+  "PMean@30": 27.1175,
+  "mean_discovery_step_success_only_at_30": 10.831168831168831,
+  "S@50": 0.245,
+  "successes_at_50": 98,
+  "PMean@50": 42.7875,
+  "mean_discovery_step_success_only_at_50": 17.479591836734695,
+  "S@100": 0.34,
+  "successes_at_100": 136,
+  "PMean@100": 78.2025,
+  "mean_discovery_step_success_only_at_100": 33.9485294117647,
+  "S@200": 0.4325,
+  "successes_at_200": 173,
+  "PMean@200": 138.8025,
+  "mean_discovery_step_success_only_at_200": 57.190751445086704,
+  "S@300": 0.5025,
+  "successes_at_300": 201,
+  "PMean@300": 191.6675,
+  "mean_discovery_step_success_only_at_300": 83.42288557213931,
+  "per_room": {
+    "Bathroom": {
+      "num_episodes": 90,
+      "S@30": 0.1,
+      "S@50": 0.12222222222222222,
+      "S@100": 0.23333333333333334,
+      "S@200": 0.34444444444444444,
+      "S@300": 0.4111111111111111
+    },
+    "Bedroom": {
+      "num_episodes": 100,
+      "S@30": 0.26,
+      "S@50": 0.34,
+      "S@100": 0.42,
+      "S@200": 0.52,
+      "S@300": 0.57
+    },
+    "Kitchen": {
+      "num_episodes": 110,
+      "S@30": 0.17272727272727273,
+      "S@50": 0.20909090909090908,
+      "S@100": 0.3090909090909091,
+      "S@200": 0.4,
+      "S@300": 0.4727272727272727
+    },
+    "LivingRoom": {
+      "num_episodes": 100,
+      "S@30": 0.23,
+      "S@50": 0.3,
+      "S@100": 0.39,
+      "S@200": 0.46,
+      "S@300": 0.55
+    }
+  },
+  "status": "COMPLETE",
+  "method": "random_feedback",
+  "split": "procthor_single_room_ood_test",
+  "num_houses": 40,
+  "workers": 2,
+  "episode_sha256": "aba0627759611e4d260883beecc458af5e1a3eb773a6827babd46a338faaa2ec",
+  "master_task_sha256": "aba0627759611e4d260883beecc458af5e1a3eb773a6827babd46a338faaa2ec",
+  "author_note": "Frozen iTHOR trained policy on held-out 40 single-room ProcTHOR test houses; zero OOD retraining",
+  "privileged_simulator_metadata_to_policy": false,
+  "type": "AUTHOR_IMPLEMENTED_CLASSIC"
+}
