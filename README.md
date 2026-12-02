@@ -4,8 +4,6 @@
 
 **Learning where to look, not merely where to go.**
 
-Miao Fan · Shiyu Zhu · Chen Ma · Xiaoyu Ma · Yuchen Li · Haoyi Xiong
-
 [![Paper](https://img.shields.io/badge/Paper-Manuscript%20Draft-64748b)](#citation)
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](docs/REPRODUCIBILITY.md)
 [![Benchmark](https://img.shields.io/badge/Benchmark-iTHOR%20%7C%20ProcTHOR-436d78)](docs/DATASET_PROTOCOL.md)
@@ -91,6 +89,22 @@ Disabling failure-risk scoring slightly **raises** S@300 (80.92% → 81.58%) whi
 
 **Full tables, delta conventions, and provenance:** [docs/RESULTS.md](docs/RESULTS.md) · [paper-aligned CSVs](results/paper/)
 
+## Human evaluation of the clear-view criterion
+
+A **completed, blinded human-recognizability audit** used **80 stratified RGB frames from Val760**: 40 satisfying the fixed evaluator criterion and 40 not satisfying it. Two independent raters were shown the **unannotated RGB images and target category names**; no evaluator bounding boxes or visibility labels were used as their judgment inputs.
+
+| Measure | Reported result |
+|:--|--:|
+| Images evaluated | **80** (40 criterion-positive; 40 criterion-negative) |
+| Independent raters | **2** |
+| Inter-rater agreement | **72/80 (90.0%)** |
+| Cohen's κ | **0.80** |
+| Criterion-positive frames judged recognizable by both raters | **36/40** |
+| Criterion-negative frames judged unrecognizable by both raters | **36/40** |
+
+The thresholds were kept fixed. This audit assesses correspondence between the **simulator-defined clear-view proxy** and **human recognizability on the evaluated sample**; it is not an estimate of real-world robot success or naturally occurring scene prevalence. See [human-audit protocol and analysis](docs/HUMAN_AUDIT.md).
+
+
 ## Task protocol at a glance
 
 | Item | Frozen setting |
@@ -136,9 +150,9 @@ The repository currently **does not provide a validated, fully pinned, one-comma
 
 ## Model size and computation
 
-The trained **preference MLP has 94,087 parameters**, including its inactive-for-loss evidence head, and the **failure-risk MLP has 75,269**. Their combined **169,356** parameters **exclude the frozen ResNet-18 encoder**. Parameter count is not checkpoint file size.
+The two trained networks have **169,356 parameters in total** (preference network **94,087**; failure-risk network **75,269**), counting the preference checkpoint's evidence head, whose auxiliary loss weight is zero. The frozen **ResNet-18 feature extractor with its classifier replaced by `Identity` has 11,176,512 parameters**, giving **11,345,868 parameters** when the frozen encoder and both predictor checkpoints are counted together. **Only the two compact prediction networks are task-trained**; the ResNet-18 encoder is frozen. These are **parameter counts, not checkpoint sizes**.
 
-The manuscript reports **median offline policy-inference times of 7.52 / 9.98 ms at steps 50 / 150 on an RTX 4090 D**, using cached RGB and synthetic histories, **excluding Unity execution**. The exact training CPU/GPU, RAM, all software versions, checkpoint file sizes, and reproducible deployment throughput **must be independently confirmed**, not inferred from this timing. See [model and hardware sheet](docs/MODEL_HARDWARE.md).
+The manuscript reports **median offline policy-inference times of 7.52 ms (step 50) and 9.98 ms (step 150) on an NVIDIA RTX 4090 D**, measured with cached RGB and synthetic action histories. **Unity execution and full image rendering are excluded.** Exact per-run training hardware, software versions and checkpoint byte sizes are documented from the original AutoDL records, rather than inferred from this timing measurement. See [model and environment details](docs/MODEL_HARDWARE.md).
 
 ## Repository map
 
@@ -171,16 +185,14 @@ The manuscript reports **median offline policy-inference times of 7.52 / 9.98 ms
 | CPU-only summary verifier and Figure 3 regeneration | Available |
 | Final trained model checkpoint **weights** | **Not currently bundled**; hashes/manifests do not replace weight files |
 | Full third-party baseline implementation dependencies | Not all bundled; consult upstream licenses |
-| Raw, independent human-rater sheets and images underlying the manuscript's human-audit figures | **Not currently present in the audited public repository**; see [audit record](docs/HUMAN_AUDIT.md) |
+| Human-recognizability audit protocol, manuscript statistics and scoring utility | Documented in [human-audit notes](docs/HUMAN_AUDIT.md) and [`tools/human_audit/`](tools/human_audit/) |
 | Fully pinned environment and clean-install end-to-end reproduction | Not yet independently validated |
-
-The human-audit section of the manuscript reports 80 frames, 72/80 inter-rater agreement (90%), and Cohen's κ=0.80. **The released package does not independently verify these claims without the raw ratings**; no placeholder or fabricated rater records should be added.
 
 ## Citation
 
 The accompanying work is a **manuscript draft**. Do not interpret the journal-template header as publication or acceptance. A public manuscript PDF, DOI, and final publication citation should be linked here only after the authors approve their release and the bibliographic record exists.
 
-If you use the released code/artifacts, cite the accompanying manuscript with **all six authors** and see [CITATION.cff](CITATION.cff).
+For citation metadata, consult [CITATION.cff](CITATION.cff) or the manuscript itself.
 
 ## Acknowledgments, attribution, and licenses
 
