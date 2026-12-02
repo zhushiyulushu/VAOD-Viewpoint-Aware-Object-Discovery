@@ -1,0 +1,8 @@
+method,s100_pct,s200_pct,s300_pct,delta_s300_baseline_minus_vaod_pp,episodes,remarks
+Random Feedback,34,43.25,50.25,-19.75,400,same frozen manifest
+Scan-and-Advance,28.5,39.75,47,-23.0,400,same frozen manifest
+PanoNav-inspired,37.25,40.25,40.25,-29.75,400,same frozen manifest; charged panoramic rotations
+EmbCLIP-adapted,16,16,16,-54,400,same frozen manifest
+CLIP-Nav-adapted,31.25,32.25,32.25,-37.75,400,same frozen manifest
+CoW-adapted,25.25,25.75,25.75,-44.25,400,same frozen manifest; RGB-D
+VAOD (ours),54.25,64.5,70,0,400,one frozen seed42; 312+88 mixed observation handling
