@@ -7,7 +7,7 @@ This is the **honest status list** for the research-code companion to the manusc
 - [x] Public repository exists and has model/source files, frozen task manifests, result summaries and plotting code.
 - [x] Final manuscript PDF checked: nine pages; body on pages 1–8, bibliography on page 9.
 - [x] PDF Table II/III/IV numbers transcribed in `results/paper/` and corresponding Markdown.
-- [x] Full manuscript author list synchronized in README and `CITATION.cff`, including **Yuchen Li**.
+- [x] Repository README intentionally omits the displayed author-name line; `CITATION.cff` retains accurate bibliographic attribution.
 - [x] ProcTHOR OOD400 manifest inspected: **400 episodes, 40 houses**, **11/10/10/9** room composition, **16** target categories.
 - [x] OOD400 manifest digest recorded: `aba0627759611e4d260883beecc458af5e1a3eb773a6827babd46a338faaa2ec`.
 - [x] Train80 preference architecture and risk architecture inspected; trainable sizes **94,087** and **75,269**, excluding ResNet-18.
@@ -18,7 +18,7 @@ This is the **honest status list** for the research-code companion to the manusc
 ## Not verified, outstanding, or publication decision required
 
 - [ ] **Upload original per-run final results for all adapted Test800 baselines** with seeds/run IDs and source hashes; current original baseline JSONs include earlier single-run values.
-- [ ] **Locate and independently validate the original 80-frame human audit data** (two completed blinded rater forms, index/hashes, rating analysis). Do **not** create synthetic evidence to match manuscript claims.
+- [ ] **Check the completed 80-frame human audit archive against its final summary** (original two blinded rating forms, frame index and scoring output); retain and back up the source records before releasing AutoDL instances.
 - [ ] Document and release **all three training-seed model weight checkpoints**, after verifying redistribution rights and ensuring no secrets, if the authors choose to publish them.
 - [ ] Validate exact **final training/evaluation/ablation CLI commands** on a clean checkout with the final weights and simulator assets; publish only verified commands.
 - [ ] Record actual **training hardware** per experiment, CPU/RAM, CUDA/driver/torch/torchvision/AI2-THOR versions, checkpoint byte sizes; no guessed specifications.
