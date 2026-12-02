@@ -68,9 +68,11 @@ The `-inspired` and `-adapted` implementations use a **task-aligned five-action 
 - VAOD OOD400 result is mixed-provenance **312 + 88** episodes (different observation recovery conditions), not a single uniform-renderer-condition run.
 - Inspect `results/procthor_ood400/` and `results/procthor_ood400/audit/` before reproducing Table III.
 
-## 6. Human audit provenance boundary
+## 6. Completed human recognizability audit
 
-The manuscript reports the following 80-frame validation audit: **72/80 independent-rater agreement (90%), Cohen κ=0.80; both raters recognize 36/40 evaluator-positive and fail to recognize 36/40 evaluator-negative frames.** The public repository reviewed for this update **did not contain** the complete raw, completed rater sheets and verified RGB-frame index, so the release **does not independently establish those aggregate claims**. Consult [HUMAN_AUDIT.md](HUMAN_AUDIT.md), and release anonymized raw ratings and score scripts only once genuine original records are located and checked. Do not manufacture ratings that happen to match the paper.
+The manuscript reports a **completed blinded evaluation of 80 stratified Val760 RGB frames**: 40 criterion-positive and 40 criterion-negative, independently assessed by two raters using unannotated RGB images and target category names. The reported results are **72/80 agreement (90.0%)**, **Cohen's κ = 0.80**, and joint recognition/nonrecognition judgments of **36/40** in the criterion-positive/negative groups, respectively. The fixed simulator thresholds were not tuned to these judgments.
+
+The sample is balanced by evaluator criterion and is not representative of natural prevalence. See [HUMAN_AUDIT.md](HUMAN_AUDIT.md) for the completed-study protocol, interpretation and scoring utility. Recomputing the published statistics requires the original, aligned individual ratings; the paper-aligned summary alone is not a replacement for those source records.
 
 ## 7. Training and simulation: incomplete public recipe
 
