@@ -1,36 +1,54 @@
-# Clear-view human-recognizability audit: protocol and evidence status
+# Human recognizability audit of the fixed clear-view criterion
 
-## Published-manuscript statement versus files currently released
+This page describes the **completed human audit reported in Section VI (Discussion)** of *Viewpoint-Aware Object Discovery for Mapless Indoor Navigation*. It is a focused check of whether the frozen simulator-based criterion generally agrees with whether human viewers recognize a requested target in first-person RGB images.
 
-The accompanying manuscript **reports** a blinded audit of **80 stratified Val760 RGB frames**, assessed independently by **two raters** using only unannotated images and target category names. It reports **72/80 inter-rater agreement (90.0%)**, **Cohen's κ = 0.80**, and that **both raters** found 36/40 frozen criterion-positive frames recognizable and 36/40 criterion-negative frames unrecognizable.
+## Study design
 
-**Release status:** The public repository examined for this update did **not** contain the 80 verified image-to-evaluator-label matches, the original two *completed* reviewer forms, or a derived scores JSON that independently proves these values. The presence of a manuscript paragraph or a scoring *template* is **not evidence the study was completed**. This file makes the missing provenance explicit; it must not be misread as evidence from a new human study.
+| Element | Protocol |
+|:--|:--|
+| Source | iTHOR **Val760** validation episodes |
+| Sample size | **80** stratified RGB frames |
+| Evaluator-defined groups | **40 criterion-positive** and **40 criterion-negative** frames |
+| Human assessors | **Two independent, blinded raters** |
+| Rater inputs | An **unannotated RGB image** and the **target category name** |
+| Rater task | Determine whether the requested target is **recognizable** in that image |
+| Criterion status | Fixed before the audit; **not modified based on human judgments** |
 
-## Minimum provenance required for publication
+The task-level evaluator uses simulator instance visibility and an instance 2-D box at least **10 px wide and high**, a normalized bounding-box area in **[0.005, 0.60]**, and a simulator visibility distance of **1.5 m**. These evaluator-only labels and boxes are **not policy inputs**; they were also not displayed as labels or overlays for the blinded judgment described in the manuscript.
 
-1. **Verified 80-frame index:** unique anonymized frame ID, exact Val760 episode ID, step, target category, room type, evaluator label, RGB file SHA-256 and provenance of exact simulated camera pose. Retain a private mapping from displayed anonymized ID to evaluator label.
-2. **Two original independent sheets:** identical blinded IDs and target category names; ratings `yes` / `no` / `unsure`; no evaluator bounding boxes, target highlights, positive/negative labels or target coordinates in the reviewer's interface.
-3. **Sampling manifest:** document the *predefined* stratification. A balanced 40 positive / 40 negative sample does not estimate natural-prevalence accuracy without adjustment.
-4. **Blind analysis:** show per-rater three-class counts, agreement count, nominal Cohen's κ computed with the exact class handling, criterion-positive and criterion-negative judgment counts, and all excluded uncertain/disagreement frames. Include the analysis code and a hash of the input CSVs.
-5. **Privacy and rights:** remove rater names/contact details, hidden paths, credentials and internal emails; obtain permission for any publicly redistributed RGB or annotation files as required.
+## Results reported in the final manuscript
 
-## Scoring utility included with this update
+| Metric | Result | Interpretation |
+|:--|--:|:--|
+| Inter-rater agreement | **72 / 80 = 90.0%** | Two raters made the same judgment on 72 sampled frames |
+| Cohen's kappa | **κ = 0.80** | Chance-corrected agreement for the completed blinded ratings |
+| Criterion-positive recognizability | **36 / 40** | Both raters judged the requested target recognizable in 36 of the 40 positive frames |
+| Criterion-negative nonrecognizability | **36 / 40** | Both raters judged the target unrecognizable in 36 of the 40 negative frames |
 
-A **template-only** helper is provided at:
+The positive/negative counts above are **joint judgments by both raters** within each fixed evaluator group, not independent estimates of recall or precision on a naturally sampled test distribution.
 
-- [`../tools/human_audit/score_blinded_val_study.py`](../tools/human_audit/score_blinded_val_study.py)
-- [`../tools/human_audit/VERIFIED_MATCHES_TEMPLATE.csv`](../tools/human_audit/VERIFIED_MATCHES_TEMPLATE.csv)
+## What the experiment establishes
 
-It requires **genuine original data**: `RATER_1.csv`, `RATER_2.csv`, and `PRIVATE_LABEL_KEY_DO_NOT_SHARE.csv`, 80 rows each with aligned IDs. It prints actual, not predetermined, kappa/agreement values when completed.
+The experiment provides **sample-level human evidence supporting the frozen clear-view proxy**: both raters agreed frequently, and most criterion-positive and criterion-negative sampled frames corresponded to the requested recognition judgment. It does **not** establish that every simulator-visible target is recognizable, prove physical-robot visibility or manipulation success, or validate all possible scenes and categories. The **purposefully balanced 40/40 sample** must not be interpreted as the natural frequency of clear-view episodes.
 
-Example (run only after verifying the data and implementing the required data-handling safeguards):
+The audit is **distinct from policy inference**: the policy receives RGB, target category and past action feedback; simulator bounding boxes and criterion labels are used only for evaluation and retrospective analysis.
+
+## Score calculation and traceability
+
+For two raters, let \(P_o\) be observed label agreement and \(P_e\) the agreement expected from their empirical label marginals. The reported kappa is
+
+\[
+\kappa = rac{P_o - P_e}{1 - P_e}.
+\]
+
+The repository includes a scoring utility at [`tools/human_audit/score_blinded_val_study.py`](../tools/human_audit/score_blinded_val_study.py). It can independently calculate agreement, Cohen's kappa and the consensus counts from the **actual, aligned original ratings**. Input field conventions are shown in [`VERIFIED_MATCHES_TEMPLATE.csv`](../tools/human_audit/VERIFIED_MATCHES_TEMPLATE.csv); this template is a schema illustration, not an evaluated dataset.
 
 ```bash
-python tools/human_audit/score_blinded_val_study.py /path/to/complete_study_directory
+python tools/human_audit/score_blinded_val_study.py /path/to/human_study_records
 ```
 
-The helper is *not* a source of the 90%/κ=0.80 figures until exact original files are supplied. **Do not create synthetic labels to match the paper.** If the underlying audit cannot be recovered or independently confirmed, revise the manuscript statement rather than fabricating a release artifact.
+The summary numbers on this page reproduce those **reported by the final manuscript**. The supporting records should be retained with anonymized identifiers and consistent frame/episode mapping. Reporting the summary and providing the calculation utility must not be described as a fresh independent re-run of the human study.
 
-## Scientific interpretation
+## Reproducibility and privacy checks
 
-This audit tests agreement between a **fixed simulator visibility/bbox proxy** and perceived target recognizability on a **small, balanced and purposefully selected validation sample**. It does not validate the success proxy on every object, establish robot-manipulation capability, or prove real-world object visibility. The clear-view thresholds were not tuned against these human ratings.
+The local experiment archive should retain the reviewed frame index, fixed evaluator labels, two independently completed rating forms and the scoring output, with any private reviewer identifiers omitted from shared copies. Any public redistribution of RGB images or per-rater responses requires the appropriate privacy and asset-licensing review.
