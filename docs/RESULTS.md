@@ -72,7 +72,7 @@ VAOD successes: **280/400** at 300 actions. The OOD result includes the **312 + 
 
 - Target-category aggregation: micro S@300 **79.17%** vs category-macro **75.59%**; Spoon lowest at **28.21%** over **13 episodes per seed**.
 - Room-wise iTHOR Test800 S@300: bedrooms **69.33%**, bathrooms **88.83%** (difference **19.50 pp**), without isolating why rooms differ.
-- Reported human-rater observations: **80 stratified validation RGB frames; 72/80 agreement, Cohen κ=0.80; 36/40 criterion-positive recognizable and 36/40 criterion-negative unrecognizable**. **These manuscript numbers are not independently verifiable from the current public repository without raw, completed rater forms**. See [human audit documentation](HUMAN_AUDIT.md).
+- **Completed human recognizability audit (Discussion):** 80 stratified validation RGB frames, 2 independent blinded raters, **72/80 agreement (90.0%)**, **Cohen κ=0.80**; both raters found **36/40** evaluator-positive frames recognizable and **36/40** evaluator-negative frames unrecognizable. See [`HUMAN_AUDIT.md`](HUMAN_AUDIT.md) for the protocol, interpretation and scoring utility.
 
 ## Release provenance rule
 

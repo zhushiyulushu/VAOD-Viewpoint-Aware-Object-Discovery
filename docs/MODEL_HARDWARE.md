@@ -26,7 +26,23 @@ The **separately trained** feasibility/failure-risk network receives the frozen 
 | Linear 64 → 5 | 325 |
 | **Feasibility network total** | **75,269** |
 
-**Combined trained model parameters: 169,356.** This count includes both model checkpoints' heads but **excludes the frozen ResNet-18 image encoder**. The RGB memory buffers and relative-coverage logic do not add learned parameters.
+**Combined task-specific checkpoint parameters: 169,356.** This includes the preference checkpoint's inactive-for-loss evidence head but **excludes the frozen image encoder**. The RGB memory buffers and relative-coverage logic do not add learned parameters.
+
+### Full model parameter footprint (including frozen backbone)
+
+The feature extractor in `sensors_revision/src/extract_rgb_features.py` loads `torchvision.models.resnet18(weights=ResNet18_Weights.IMAGENET1K_V1)` and replaces its 1000-class `fc` with `torch.nn.Identity()`. For this architecture, the frozen encoder contains **11,176,512 parameters**.
+
+| Model group | Parameter count | Optimized in VAOD training? |
+|:--|--:|:--|
+| Frozen ResNet-18, classifier removed | 11,176,512 | No |
+| Action-preference checkpoint (all heads) | 94,087 | Yes; evidence head has zero auxiliary-loss weight |
+| Failure-risk network | 75,269 | Yes, independently |
+| **Total parameters loaded across these modules** | **11,345,868** | — |
+| **Task-specific checkpoint parameters (including dormant evidence head)** | **169,356** | Preference & failure-risk models |
+| **Scoring-path task-specific parameters (excluding evidence head)** | **169,098** | Receives training gradients through preference / feasibility losses |
+
+For reference, **43.28 MiB** is the mathematical float32 payload of 11,345,868 parameters (assuming all stored as 4-byte floats), **not a measured checkpoint file size, full GPU memory use or complete run-time footprint**. Actual `.pt` sizes depend on serialization, and input activations, feature buffers, CUDA context and Unity rendering consume additional memory.
+
 
 **Not the same as checkpoint size:** `.pt` file sizes depend on the serialization format, dtype, optimizer states if stored, and checkpoint metadata. Actual model checkpoint byte sizes are **not verified from the current GitHub repository**, because the final weights are not bundled. Do not write `169k parameters = 169 KB`.
 

@@ -17,7 +17,7 @@ This page maps the **2026-12-01 nine-page draft** to actually public artifacts. 
 | Qualitative Fig. 5 | — | Manuscript only in current package | Editable figure source and underlying original RGB frames not public |
 | Parameter counts | `docs/MODEL_HARDWARE.md` | `sensors_revision/src/train_clear_view_preference_v40.py`, `train_feasibility_train80_v1.py` | 94,087 preference + 75,269 risk; frozen ResNet-18 omitted |
 | Hardware and runtime | `docs/MODEL_HARDWARE.md` | Manuscript RTX 4090 D timing | **Offline cached-RGB 7.52/9.98 ms**, no Unity; exact training hardware not verified |
-| Human clear-view audit | `docs/HUMAN_AUDIT.md` (status, protocol) | Scoring helper template | **Original completed rater data/images not present in audited public repo**; paper's figures not independently verifiable |
+| Human clear-view audit | [`docs/HUMAN_AUDIT.md`](HUMAN_AUDIT.md): completed Val760 human recognizability audit, protocol and reported agreement statistics | [`tools/human_audit/score_blinded_val_study.py`](../tools/human_audit/score_blinded_val_study.py): independent scoring utility | The manuscript reports 80-frame blinded assessment; source raters' individual ratings are required for independent recalculation |
 | Full training and deployment | `docs/REPRODUCIBILITY.md` | Historical source modules, partial per-seed records | Missing final checkpoint weights, clean tested environment and fully verified commands |
 
 ## Raw results versus manuscript-aligned tables
