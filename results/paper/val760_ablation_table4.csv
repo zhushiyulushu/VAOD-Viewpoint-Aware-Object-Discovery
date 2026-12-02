@@ -1,0 +1,7 @@
+variant,s50_pct,s100_pct,s300_pct,delta_s300_variant_minus_full_pp,failed_action_pct,delta_failed_variant_minus_full_pp,episodes
+A1_no_coverage,60,70.13,78.82,-2.11,11.24,-0.99,760
+A2_no_rgb_longmem,55.66,60,64.87,-16.05,25.37,13.15,760
+A3_no_feasibility,57.5,67.5,81.58,0.66,14.31,2.08,760
+A4_no_action_feedback,48.42,59.08,74.74,-6.18,22.15,9.92,760
+A5_rule_only,33.29,34.21,34.74,-46.18,41.59,29.37,760
+Full_VAOD,60,71.58,80.92,0,12.23,0,760

@@ -1,239 +1,191 @@
+<div align="center">
+
 # VAOD: Viewpoint-Aware Object Discovery for Mapless Indoor Navigation
 
-**Research implementation, evaluation records, and reproducible figures for clear-view object discovery.**
+**Learning where to look, not merely where to go.**
 
-[![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Environment](https://img.shields.io/badge/Environment-AI2--THOR%20%7C%20ProcTHOR-536878)](https://github.com/allenai/ai2thor)
-[![Artifacts](https://img.shields.io/badge/Artifacts-verified%20summaries-366B61)](docs/RELEASE_VERIFICATION_20261109.txt)
+Miao Fan · Shiyu Zhu · Chen Ma · Xiaoyu Ma · Yuchen Li · Haoyi Xiong
 
-**Authors:** Miao Fan, Shiyu Zhu, Chen Ma, Xiaoyu Ma, and Haoyi Xiong  
-**Manuscript:** *Viewpoint-Aware Object Discovery for Mapless Indoor Navigation*  
-**Code repository:** https://github.com/zhushiyulushu/VAOD-Viewpoint-Aware-Object-Discovery
+[![Paper](https://img.shields.io/badge/Paper-Manuscript%20Draft-64748b)](#citation)
+[![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](docs/REPRODUCIBILITY.md)
+[![Benchmark](https://img.shields.io/badge/Benchmark-iTHOR%20%7C%20ProcTHOR-436d78)](docs/DATASET_PROTOCOL.md)
+[![Results](https://img.shields.io/badge/Results-paper--aligned-387b68)](docs/RESULTS.md)
 
-> **Release scope.** This repository provides the released VAOD source files, fixed task records, final experimental summaries, integrity checks, and figure-generation code. It is **not yet a self-contained, one-command end-to-end training release**: large checkpoints, simulator assets, some external baseline implementations, and a fully pinned installation environment are not included.
+**[Method](#method) · [Results](#main-results) · [Installation & checks](#quick-start) · [Data protocol](docs/DATASET_PROTOCOL.md) · [Reproducibility](docs/REPRODUCIBILITY.md) · [Artifacts](docs/PAPER_ARTIFACT_INDEX.md)**
 
-## At a glance
+</div>
 
-VAOD considers a more specific objective than conventional object-goal navigation: **find a first-person viewpoint from which a requested object is clearly visible**, instead of merely approaching its location. A policy receives RGB observations and a target category, and selects one of five *charged* primitive actions. Target boxes and simulator state are used **only by the evaluator** to determine success.
+<p align="center">
+  <img src="assets/vaod_motivation.png" alt="Illustration of exhaustive scanning, greedy local search, and VAOD viewpoint discovery" width="100%">
+</p>
 
-**Main results:** **79.17 ± 2.07% Success@300** on 800 held-out iTHOR episodes (three training seeds), and **70.00% Success@300** on a frozen 400-episode ProcTHOR transfer benchmark (one frozen seed-42 policy, without retraining).
+> **Figure note:** The illustration is conceptual, not an example of measured policy trajectories. The preview above was cropped from the accompanying manuscript draft.
 
-**Quick links:** [Method](#method) · [Task & metrics](#task-and-evaluation-protocol) · [Results](#experimental-results) · [Quick start](#quick-start) · [Figure reproduction](#figures-and-visualization) · [Reproducibility scope](#reproducibility-and-release-scope) · [Citation](#citation)
+## Overview
 
-## Method
+A robot may reach a target's vicinity without obtaining a sufficiently clear view of it. **VAOD** studies *single-room, mapless, target-conditioned object discovery*: given a target category and current RGB observation, the policy must obtain its first qualifying view within a budget of charged primitive camera/body actions.
 
-VAOD combines **two learned networks** with **two history-driven, deterministic mechanisms**. Privileged scene geometry is used only to construct *offline training labels*, never to guide the deployed policy on test scenes.
+VAOD combines **two trained predictors** and **two deterministic history mechanisms**:
 
-| Component | Role | Training / inference |
-|:--|:--|:--|
-| **Action-preference network** | Predicts five target-conditioned action scores from frozen ResNet-18 RGB features, a goal embedding, recent action/feedback history, and progress | Learns from training-scene viewpoint-graph soft preferences |
-| **Action-failure network** | Estimates the likelihood that each action will fail physically | Separately trained with action-validity labels |
-| **RGB long-term memory** | Penalizes repeating actions at visually similar revisited viewpoints | Deterministic online memory, not a learned third network |
-| **Action-feedback relative coverage** | Encourages less-visited relative cells and orientations when exploration stagnates | Deterministic dead reckoning from executed actions and binary feedback |
+1. **Graph-supervised action preferences:** offline viewpoint graphs constructed **only from training scenes** provide distance-based soft supervision for a target-conditioned RGB policy.
+2. **Auxiliary action-failure predictor:** estimates the risk of unsuccessful primitive transitions and discourages infeasible choices; its main observed benefit is fewer failed actions, **not a demonstrated gain in 300-action success**.
+3. **RGB long-term memory:** discourages repeated actions at visually similar revisited viewpoints.
+4. **Action-feedback relative coverage:** uses dead reckoning from executed actions and binary feedback to encourage unexplored relative cells/orientations when a conditional trigger activates from step 101 onward.
 
-**Training-to-deployment boundary**
+The **deployed policy does not receive** a test-scene viewpoint graph, global map, ground-truth pose, target location, future RGB frames, or evaluator-side bounding boxes. The success evaluator is separate from the policy.
 
-```text
-TRAINING SCENES (offline)                     TEST SCENES (online)
-Viewpoint graph + action validity             RGB frame + target category
-          |                                              |
-          v                                              v
-  Soft action preferences                       Frozen ResNet-18 features
-  + action-validity labels                                 |
-          |                                     +----------+----------+
-          v                                     |                     |
-  Train preference MLP                  Preference MLP       Failure-risk MLP
-  and failure-risk MLP                          |                     |
-                                                +----------+----------+
-                                                           |
-                               RGB revisit penalties + feedback-based coverage
-                                                           |
-                                                           v
-                                                  Select one of 5 actions
-                                                           |
-                                                           v
-                                                Execute; store action feedback
-```
+<p align="center">
+  <img src="assets/vaod_framework.png" alt="VAOD offline graph supervision and online RGB/action-feedback policy overview" width="100%">
+</p>
 
-The online policy uses **no test-scene viewpoint graph, global map, ground-truth pose, object coordinates, future observation, or evaluator-provided object bounding box**. See the method code in [`sensors_revision/src/`](sensors_revision/src/) and the protocol notes in [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md).
+## Main results
 
-## Task and evaluation protocol
+All Success@K entries denote the percentage of episodes that first satisfy the fixed clear-view criterion within **K charged actions**. **PMean@300** assigns a discovery its first-success action and a failure a cost of **301**; lower is better. **Do not interpret PMean as the mean length of successful trajectories alone.**
 
-An episode specifies a scene, a start configuration, and a target category. The policy observes a **300 × 300 RGB image**, the target category, and its own previous actions and execution feedback. The evaluated action set is:
+### iTHOR Test800 — 20 unseen scenes, 800 episodes
 
-| Primitive action | Simulator change |
-|:--|:--|
-| `MoveAhead` | Move forward 0.25 m |
-| `RotateLeft` / `RotateRight` | Rotate the body by 90° |
-| `LookUp` / `LookDown` | Change camera horizon by 30° |
+Values are **mean ± sample standard deviation over three evaluations**. VAOD's evaluations use **three training seeds: 7, 42, and 99**. Random Feedback varies its policy random seeds; other comparison rows represent repeated evaluations of frozen policies. These sources of variability are **not identical**.
 
-Every action attempt consumes one step, including failed moves and camera changes. There is no free panorama or uncharged exploration action.
-
-**Evaluator-only clear-view criterion.** A target instance must be marked visible by the simulator and have a valid 2-D image bounding box with width and height at least **10 pixels**, and normalized area between **0.005 and 0.60**. The setup uses an AI2-THOR visibility distance of **1.5 m**. Initial configurations that already meet the criterion are excluded from the constructed evaluation tasks. These evaluator thresholds are not observed by the policy.
-
-We use the following metrics:
-
-- **Success@K (S@K):** percentage of episodes in which a qualifying target view is found within at most `K` charged actions.
-- **PMean@300:** mean discovery cost, where a success is charged its first discovery step and a failure is charged **301**. This is *not* the average number of actions over successful episodes alone.
-
-### Datasets and splits
-
-| Collection | Role | Scenes / houses | Evaluated episodes |
-|:--|:--|--:|--:|
-| AI2-THOR / iTHOR | Training | 80 scenes | 6,400 |
-| AI2-THOR / iTHOR | Validation (evaluated subset) | 19 scenes | 760 |
-| AI2-THOR / iTHOR | Held-out test | 20 scenes | 800 |
-| ProcTHOR-10K official test split | Frozen single-room transfer | 40 houses | 400 |
-
-The iTHOR test set has 40 fixed episodes per scene, with 200 episodes per room type. ProcTHOR transfer uses 10 episodes per house (11 kitchens, 10 living rooms, 10 bedrooms, and 9 bathrooms). The **same frozen ProcTHOR task manifest** is shared by all seven evaluated methods.
-
-**Data resources:** [AI2-THOR](https://github.com/allenai/ai2thor) · [ProcTHOR-10K](https://github.com/allenai/procthor-10k) · [iTHOR evaluation episodes](data/episodes/test_episodes.jsonl) · [Scene split record](data/splits/scene_split.json) · [ProcTHOR OOD400 episodes](data/procthor_ood400/episodes.jsonl).
-
-The repository contains *staged manifests and selected result artifacts*, not complete redistributed simulator scene assets. Run-specific evaluation manifests govern the reported 760-episode validation subset; do not assume every staged validation-list file is identical to that subset without checking its episode count and run provenance.
-
-## Experimental results
-
-### iTHOR: held-out 800-episode test set
-
-The VAOD row reports **mean ± sample standard deviation over three training seeds (7, 42, 99)**. Other entries are single evaluations under the paper's common clear-view protocol.
-
-| Method | Success@50 (%) | Success@100 (%) | Success@200 (%) | Success@300 (%) | PMean@300 ↓ |
+| Method | S@50 (%) | S@100 (%) | S@200 (%) | S@300 (%) | PMean@300 ↓ |
 |:--|--:|--:|--:|--:|--:|
 | **VAOD (ours)** | **52.21 ± 3.15** | **64.58 ± 3.51** | **74.42 ± 2.06** | **79.17 ± 2.07** | **106.13 ± 6.67** |
-| Random Feedback | 30.75 | 40.25 | 53.62 | 61.50 | 167.41 |
-| Scan-and-Advance | 25.50 | 33.75 | 45.00 | 52.25 | 186.44 |
-| PanoNav configuration | 26.13 | 27.88 | 28.13 | 28.50 | 221.30 |
-| EmbCLIP configuration | 13.88 | 14.12 | 14.12 | 14.12 | 259.42 |
-| CLIP-Nav configuration | 18.62 | 18.88 | 19.00 | 19.00 | 246.11 |
-| CoW (RGB-D) configuration | 18.62 | 19.38 | 19.88 | 19.88 | 243.88 |
+| Random Feedback | 30.79 ± 0.90 | 41.42 ± 1.09 | 52.71 ± 0.29 | 61.38 ± 0.43 | 167.17 ± 1.42 |
+| Scan-and-Advance | 25.50 ± 0.00 | 33.75 ± 0.00 | 45.00 ± 0.00 | 52.25 ± 0.00 | 186.44 ± 0.00 |
+| PanoNav-inspired | 26.04 ± 0.14 | 28.17 ± 0.40 | 28.46 ± 0.47 | 28.83 ± 0.47 | 220.59 ± 1.15 |
+| EmbCLIP-adapted | 14.04 ± 0.14 | 14.33 ± 0.19 | 14.38 ± 0.25 | 14.38 ± 0.25 | 258.85 ± 0.54 |
+| CLIP-Nav-adapted | 18.42 ± 0.19 | 18.75 ± 0.12 | 18.96 ± 0.07 | 18.96 ± 0.07 | 246.36 ± 0.24 |
+| CoW-adapted (RGB-D) | 18.54 ± 0.07 | 19.33 ± 0.07 | 19.83 ± 0.07 | 19.83 ± 0.07 | 244.04 ± 0.19 |
 
-**Source:** [`results/ithor/main/`](results/ithor/main/) contains the final seed-wise summaries and run manifests. Selected baseline summaries are in [`results/ithor/baselines/`](results/ithor/baselines/). These are results of *evaluated configurations in this task*, not the original papers' published benchmark scores. CoW additionally uses depth; the VAOD policy uses RGB.
+VAOD exceeds the strongest S@300 baseline, Random Feedback, by **17.79 percentage points**. The reported paired, 20-scene bootstrap comparison uses **20,000 resamples**, giving a 95% CI of **[13.50, 22.08] pp** for VAOD minus Random Feedback. The three-seed standard deviation is *not* a scene-level confidence interval.
 
-### ProcTHOR: frozen, cross-dataset transfer
+**Important baseline qualification:** `-inspired` / `-adapted` methods are task-aligned implementations evaluated with VAOD's five-action, clear-view protocol. **These are not official results reported by the original papers.** PanoNav-inspired uses four actual, charged 90° panoramic rotations; CoW-adapted additionally uses depth. See [baseline provenance](docs/BASELINES.md).
 
-VAOD uses the frozen **seed-42** policy and the same target vocabulary, **without retraining or tuning**. All rates below are percentages for a common 40-house, 400-episode task list.
+### ProcTHOR OOD400 — frozen cross-dataset evaluation
 
-| Method | Success@100 (%) | Success@200 (%) | Success@300 (%) |
+The **same iTHOR-trained seed-42 VAOD policy**, without OOD retraining or tuning, was evaluated on **400 episodes from 40 single-room houses** drawn from the ProcTHOR-10K official test collection. The frozen tasks cover **16 of the 20** target categories.
+
+| Method | S@100 (%) | S@200 (%) | S@300 (%) |
 |:--|--:|--:|--:|
 | **VAOD (ours)** | **54.25** | **64.50** | **70.00** |
 | Random Feedback | 34.00 | 43.25 | 50.25 |
 | Scan-and-Advance | 28.50 | 39.75 | 47.00 |
-| PanoNav configuration | 37.25 | 40.25 | 40.25 |
-| EmbCLIP configuration | 16.00 | 16.00 | 16.00 |
-| CLIP-Nav configuration | 31.25 | 32.25 | 32.25 |
-| CoW (RGB-D) configuration | 25.25 | 25.75 | 25.75 |
+| PanoNav-inspired | 37.25 | 40.25 | 40.25 |
+| EmbCLIP-adapted | 16.00 | 16.00 | 16.00 |
+| CLIP-Nav-adapted | 31.25 | 32.25 | 32.25 |
+| CoW-adapted (RGB-D) | 25.25 | 25.75 | 25.75 |
 
-**Source:** [`results/procthor_ood400/`](results/procthor_ood400/) contains the seven summaries, with additional audits under [`results/procthor_ood400/audit/`](results/procthor_ood400/audit/). The frozen episode manifest is [`data/procthor_ood400/episodes.jsonl`](data/procthor_ood400/episodes.jsonl), SHA-256:
+The transfer evaluation is **single-seed**, uses a frozen 40-house subset, and includes documented invalid-RGB handling. VAOD's 400 episodes comprise **312 earlier quality-checked episodes plus 88 completed with observation-hold recovery**. This is a measured **simulator** transfer result, not a general claim of physical-robot or unseen-distribution robustness. See [dataset provenance](docs/DATASET_PROTOCOL.md) and [reproducibility limitations](docs/REPRODUCIBILITY.md).
 
-```text
-aba0627759611e4d260883beecc458af5e1a3eb773a6827babd46a338faaa2ec
-```
+### Val760 — ablation study (seed 42)
 
-The ProcTHOR evaluations include a documented handling procedure for invalid all-white rendered RGB frames. VAOD's transfer result combines 312 earlier quality-checked episodes with 88 episodes completed under observation-hold recovery. These details, the 40-house sample, and the single evaluated VAOD seed constrain generalization claims; consult the manuscript and audit records.
+| Variant | S@50 (%) | S@100 (%) | S@300 (%) | Failed actions (%) |
+|:--|--:|--:|--:|--:|
+| Full VAOD | 60.00 | 71.58 | 80.92 | 12.23 |
+| A1: without relative coverage | 60.00 | 70.13 | 78.82 | 11.24 |
+| A2: without RGB long-term memory | 55.66 | 60.00 | 64.87 | 25.37 |
+| A3: without failure-risk penalty | 57.50 | 67.50 | 81.58 | 14.31 |
+| A4: without action/feedback input | 48.42 | 59.08 | 74.74 | 22.15 |
+| A5: rule-only control | 33.29 | 34.21 | 34.74 | 41.59 |
 
-### Validation ablations (seed 42)
+Disabling failure-risk scoring slightly **raises** S@300 (80.92% → 81.58%) while **increasing** failed actions (12.23% → 14.31%). This supports an action-feasibility trade-off, **not** an unconditional success benefit. A1 and Full also differ at S@100, before coverage may activate, so their S@300 contrast should **not** be interpreted as an isolated causal estimate of the coverage module.
 
-| Configuration | Success@300 (%) | Change vs. full VAOD (pp) |
-|:--|--:|--:|
-| Full VAOD | 80.92 | — |
-| Without relative coverage | 78.82 | −2.11 |
-| Without RGB long-term memory | 64.87 | −16.05 |
-| Without failure-risk scoring | 81.58 | +0.66 |
-| Without action/feedback inputs | 74.74 | −6.18 |
-| Rule-only control | 34.74 | −46.18 |
+**Full tables, delta conventions, and provenance:** [docs/RESULTS.md](docs/RESULTS.md) · [paper-aligned CSVs](results/paper/)
 
-The largest individual removal drop in this validation table occurs without RGB long-term memory. Removing failure-risk scoring slightly increases Success@300 but also increases unsuccessful action attempts, so its role should be interpreted as an action-feasibility trade-off. The relative-coverage ablation exhibits a pre-activation difference at Success@100; its result should not be presented as an isolated causal estimate. Records are in [`results/ithor/ablations/`](results/ithor/ablations/); the paper's rule-only row is internally labeled `A6` in some artifacts.
+## Task protocol at a glance
+
+| Item | Frozen setting |
+|:--|:--|
+| Policy input | 300 × 300 RGB, target category, previous action/success feedback |
+| Actions | `MoveAhead` (0.25 m), `RotateLeft/Right` (90°), `LookUp/Down` (30°) |
+| Action budget | 300 **attempted**, charged primitive actions per evaluation |
+| Training supervision | 3,640 retained trajectories, ≤30 actions per trajectory, 35,610 supervised steps; 80 iTHOR training scenes |
+| Clear view (evaluator only) | Simulator instance visibility, bbox width/height ≥10 px, normalized area 0.005–0.60, visibility distance 1.5 m |
+| iTHOR splits | 80 train / 20 validation / 20 held-out test scenes; reported Val760 uses 19 validation scenes, Test800 uses 20 test scenes |
+| ProcTHOR frozen subset | 40 houses × 10 episodes; 11 kitchens, 10 living rooms, 10 bedrooms, 9 bathrooms |
+
+**The 30-action training-trajectory cap and 300-action evaluation budget are distinct.** The stored task manifest may contain `max_steps=30`; evaluation explicitly uses a 300-action override. The progress input saturates after 30 actions. **No matched 300-action trajectory-training comparison was conducted.** Details: [dataset protocol](docs/DATASET_PROTOCOL.md).
 
 ## Quick start
 
-**This quick start verifies the released records; it does not retrain VAOD or launch the Unity simulator.** The reported artifact check was run using Python 3.11.
+The following commands **verify released summaries and regenerate a paper plot**. They do *not* train a model or run the Unity simulator.
 
 ```bash
 git clone https://github.com/zhushiyulushu/VAOD-Viewpoint-Aware-Object-Discovery.git
 cd VAOD-Viewpoint-Aware-Object-Discovery
-
-# Standard-library-only verification of summaries, fixed tasks, and Fig. 3 inputs
 python tools/verify_publication_artifacts.py --repo . --check-figure
 ```
 
-Expected terminal message:
+Expected success marker:
 
 ```text
 GITHUB_ARTIFACT_DATA_CHECK_PASS
 ```
 
-This verifies the consistency of the released **result summaries, task hash, and Figure 3 provenance**, not a fresh training run or a full AI2-THOR rollout.
-
-### Recreate Figure 3 on CPU
+To regenerate Figure 3 on CPU:
 
 ```bash
 python -m pip install matplotlib
 python figures/plot_fig3_final_linebar.py --repo .
 ```
 
-The plotting script reads the recorded 30-epoch preference-training CSV files and final seed-wise test summaries, checks the expected success means, and writes a vector PDF, a 300-dpi PNG, and a provenance JSON file to [`figures/outputs/`](figures/outputs/). **It does not require a GPU or the simulator.**
+The repository currently **does not provide a validated, fully pinned, one-command end-to-end training + simulator evaluation workflow**. Do not equate these read-only checks with independent reproduction. See [REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) and the [release checklist](docs/RELEASE_CHECKLIST.md).
 
-![VAOD training loss and budgeted success](figures/outputs/fig3_final_loss_lines_success_bars_28pt.png)
+<p align="center">
+  <img src="figures/outputs/fig3_final_loss_lines_success_bars_28pt.png" alt="Three-seed training loss and iTHOR discovery success by action budget" width="82%">
+</p>
 
-*Figure 3: (a) Three preference-network training-loss curves. (b) Five action-budget Success@K means with sample-standard-deviation error bars across training seeds.*
+## Model size and computation
 
-For the original room-wise figure, see [`figures/outputs/fig4_original.pdf`](figures/outputs/fig4_original.pdf), [`figures/inputs/fig4_metrics.json`](figures/inputs/fig4_metrics.json), and [`figures/plot_fig3_fig4_original.py`](figures/plot_fig3_fig4_original.py). The original plotting entry point and its environment-specific dependencies should be checked before rerunning it.
+The trained **preference MLP has 94,087 parameters**, including its inactive-for-loss evidence head, and the **failure-risk MLP has 75,269**. Their combined **169,356** parameters **exclude the frozen ResNet-18 encoder**. Parameter count is not checkpoint file size.
 
-## Repository structure
+The manuscript reports **median offline policy-inference times of 7.52 / 9.98 ms at steps 50 / 150 on an RTX 4090 D**, using cached RGB and synthetic histories, **excluding Unity execution**. The exact training CPU/GPU, RAM, all software versions, checkpoint file sizes, and reproducible deployment throughput **must be independently confirmed**, not inferred from this timing. See [model and hardware sheet](docs/MODEL_HARDWARE.md).
+
+## Repository map
 
 ```text
-VAOD-Viewpoint-Aware-Object-Discovery/
-├── README.md                      Project overview and verified results
-├── CITATION.cff                   Machine-readable citation metadata
-├── src/vaod/                      Simulator/task utilities
-├── sensors_revision/
-│   ├── src/                       VAOD model, training, and evaluation code
-│   └── scripts/                   Selected frozen-protocol verification
-├── data/
-│   ├── episodes/                  Staged iTHOR episode lists
-│   ├── splits/                    Scene split metadata
-│   └── procthor_ood400/           Frozen transfer task manifest
+.
+├── README.md / CITATION.cff
+├── assets/                     Preview crops from the manuscript
+├── docs/                       Dataset, baselines, results, environment, evidence
 ├── results/
-│   ├── training/                  Three training-loss curves and manifests
-│   ├── ithor/                     Main, baseline, and ablation summaries
-│   └── procthor_ood400/           Seven OOD400 results and audit evidence
-├── figures/                       Figure sources, inputs, and outputs
-├── tools/                         Read-only artifact verification
-└── docs/                          Protocol, provenance, and release notes
+│   ├── paper/                  Paper-aligned summary CSVs (not new evaluations)
+│   ├── ithor/                  Available source summaries for seeds and ablations
+│   ├── procthor_ood400/        Seven transfer summaries + audits
+│   └── training/               Training loss curves and manifests
+├── data/                       Frozen episode manifests and scene splits
+├── figures/                    Available figure scripts and plots
+├── sensors_revision/src/       Final-model-family training/evaluation code + historical stages
+├── src/vaod/                  Simulator/task utilities and historical source
+└── tools/                      Read-only artifact verifier and human-audit scoring helper
 ```
 
-For a direct map of paper claims to files, see [`docs/PAPER_ARTIFACT_INDEX.md`](docs/PAPER_ARTIFACT_INDEX.md). Original relative source paths are intentionally retained when moving them could break historical Python imports.
+**[Paper-to-file index](docs/PAPER_ARTIFACT_INDEX.md)** distinguishes released original records, manuscript-aligned aggregate tables, and unreleased materials.
 
-## Reproducibility and release scope
+## What is—and is not—released
 
-| Capability | Current release | How to access it |
-|:--|:--|:--|
-| Verify final iTHOR three-seed summaries | **Available** | [`tools/verify_publication_artifacts.py`](tools/verify_publication_artifacts.py) |
-| Verify frozen ProcTHOR OOD400 summaries and task digest | **Available** | Same verifier; [`results/procthor_ood400/`](results/procthor_ood400/) |
-| Verify A4 validation result and selected ablation records | **Available** | [`results/ithor/ablations/`](results/ithor/ablations/) |
-| Regenerate Fig. 3 without GPU | **Available** | [`figures/plot_fig3_final_linebar.py`](figures/plot_fig3_final_linebar.py) |
-| Inspect original Fig. 4 and metrics | **Available** | [`figures/inputs/fig4_metrics.json`](figures/inputs/fig4_metrics.json) |
-| Full simulator installation and end-to-end training from scratch | **Not yet validated as a turnkey workflow** | [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) |
-| Final learned checkpoint downloads | **Not bundled in this repository** | See model training/run manifests; no public checkpoint URL is claimed |
-| Complete original implementations of external comparison methods | **Not all bundled** | Evaluated summary records are released; third-party implementations remain governed by their own licenses |
+| Item | Public release status |
+|:--|:--|
+| Core VAOD source modules, split records, OOD400 task list | Available |
+| Main three-seed per-run iTHOR summaries and 30-epoch training traces | Available |
+| Paper-aligned aggregate baseline tables and OOD400/Val760 summaries | Available (original per-run source files for every updated baseline may not be public) |
+| CPU-only summary verifier and Figure 3 regeneration | Available |
+| Final trained model checkpoint **weights** | **Not currently bundled**; hashes/manifests do not replace weight files |
+| Full third-party baseline implementation dependencies | Not all bundled; consult upstream licenses |
+| Raw, independent human-rater sheets and images underlying the manuscript's human-audit figures | **Not currently present in the audited public repository**; see [audit record](docs/HUMAN_AUDIT.md) |
+| Fully pinned environment and clean-install end-to-end reproduction | Not yet independently validated |
 
-The source modules have been checked for Python syntax, but **not every full training and inference command has been rerun in a clean installation**. See [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) for the recorded protocol and outstanding command-level validation. Prior experiments used multiple AutoDL instances; the published records are a curated archive rather than newly generated runs.
+The human-audit section of the manuscript reports 80 frames, 72/80 inter-rater agreement (90%), and Cohen's κ=0.80. **The released package does not independently verify these claims without the raw ratings**; no placeholder or fabricated rater records should be added.
 
 ## Citation
 
-If this repository or its evaluation artifacts support your work, please cite the accompanying manuscript:
+The accompanying work is a **manuscript draft**. Do not interpret the journal-template header as publication or acceptance. A public manuscript PDF, DOI, and final publication citation should be linked here only after the authors approve their release and the bibliographic record exists.
 
-> **Viewpoint-Aware Object Discovery for Mapless Indoor Navigation**  
-> Miao Fan, Shiyu Zhu, Chen Ma, Xiaoyu Ma, and Haoyi Xiong.
+If you use the released code/artifacts, cite the accompanying manuscript with **all six authors** and see [CITATION.cff](CITATION.cff).
 
-Citation metadata is provided in [`CITATION.cff`](CITATION.cff). Publication venue, year, and DOI should be added after a public bibliographic record is available; no acceptance status is claimed here.
+## Acknowledgments, attribution, and licenses
 
-## Acknowledgments and third-party resources
+VAOD uses the [AI2-THOR](https://github.com/allenai/ai2thor), [ProcTHOR](https://github.com/allenai/procthor-10k), [PyTorch](https://pytorch.org/), and [torchvision](https://pytorch.org/vision/) ecosystems. Literature-inspired baselines cite the original EmbCLIP, CLIP-Nav, CoW, and PanoNav publications; **our adapted numbers must not be attributed as official results of those authors**.
 
-This research uses [AI2-THOR](https://github.com/allenai/ai2thor) and [ProcTHOR-10K](https://github.com/allenai/procthor-10k). Comparisons refer to research on EmbCLIP, CLIP-Nav, CoW, and PanoNav; please consult the respective original publications and software terms when using those methods. Their reported scores here are measured under **this repository's clear-view discovery protocol**, not taken from the source papers' original benchmark tables.
+**No blanket repository license is asserted:** redistribution of external code, simulator assets, model weights, and paper assets requires checking their respective rights. Add a project `LICENSE` only after the authors choose one and confirm permissions. Do not upload private AutoDL paths, credentials, or unlicensed pretrained weights.
 
-**Licensing note:** The repository does not currently declare a blanket license covering all included or referenced materials. Code, simulator assets, pretrained weights, and third-party dependencies may have different redistribution requirements. Do not assume that external assets are included or freely redistributable.
-
-## Questions and maintenance
-
-Please use [GitHub Issues](https://github.com/zhushiyulushu/VAOD-Viewpoint-Aware-Object-Discovery/issues) to report documentation problems or questions about the released artifacts. When reporting a result discrepancy, include the relevant seed, episode-manifest identifier, result file, and integrity-check output. Do **not** post authentication tokens, private paths containing credentials, or copyrighted third-party weights.
+For questions or reproducibility reports, open a [GitHub Issue](https://github.com/zhushiyulushu/VAOD-Viewpoint-Aware-Object-Discovery/issues) with the seed, task manifest, source summary, and verification output.

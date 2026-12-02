@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the accompanying VAOD manuscript."
+message: "Please cite the VAOD manuscript when using this code or its evaluation artifacts."
 type: software
 title: "VAOD: Viewpoint-Aware Object Discovery for Mapless Indoor Navigation"
 authors:
@@ -11,6 +11,11 @@ authors:
     family-names: Ma
   - given-names: Xiaoyu
     family-names: Ma
+  - given-names: Yuchen
+    family-names: Li
   - given-names: Haoyi
     family-names: Xiong
 repository-code: "https://github.com/zhushiyulushu/VAOD-Viewpoint-Aware-Object-Discovery"
+abstract: >-
+  Research code and artifacts for target-conditioned, mapless,
+  single-room clear-view object discovery in iTHOR and ProcTHOR.
